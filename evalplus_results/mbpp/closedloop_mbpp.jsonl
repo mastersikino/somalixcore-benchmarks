@@ -1,0 +1,378 @@
+{"task_id": "Mbpp/3", "solution": "def is_not_prime(n):\n    if n < 2:\n        return True\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return True\n    return False"}
+{"task_id": "Mbpp/2", "solution": "def similar_elements(test_tup1, test_tup2):\n    return tuple(set(test_tup1) & set(test_tup2))"}
+{"task_id": "Mbpp/8", "solution": "def square_nums(nums):\n    return [x**2 for x in nums]"}
+{"task_id": "Mbpp/6", "solution": "def differ_At_One_Bit_Pos(a, b):\n    x = a ^ b\n    return x > 0 and (x & (x - 1)) == 0"}
+{"task_id": "Mbpp/7", "solution": "import re\n\n\ndef find_char_long(text):\n    return re.findall(r\"\\b\\w{4,}\\b\", text)"}
+{"task_id": "Mbpp/4", "solution": "import heapq\n\n\ndef heap_queue_largest(numbers, n):\n    return heapq.nlargest(n, numbers)"}
+{"task_id": "Mbpp/12", "solution": "def sort_matrix(M):\n    return sorted(M, key=sum)"}
+{"task_id": "Mbpp/9", "solution": "def find_Rotations(s: str) -> int:\n    return (s + s).find(s, 1)"}
+{"task_id": "Mbpp/11", "solution": "def remove_Occ(s, ch):\n    first = s.find(ch)\n    last = s.rfind(ch)\n    if first == -1:\n        return s\n    if first == last:\n        return s[:first] + s[first + 1 :]\n    return s[:first] + s[first + 1 : last] + s[last + 1 :]"}
+{"task_id": "Mbpp/17", "solution": "def square_perimeter(side):\n    return 4 * side"}
+{"task_id": "Mbpp/14", "solution": "def find_Volume(l, b, h):\n    return (l * b * h) / 2"}
+{"task_id": "Mbpp/18", "solution": "def remove_dirty_chars(char_str, dirty_str):\n    dirty_set = set(dirty_str)\n    return \"\".join(c for c in char_str if c not in dirty_set)"}
+{"task_id": "Mbpp/19", "solution": "def test_duplicate(array):\n    return len(array) != len(set(array))"}
+{"task_id": "Mbpp/16", "solution": "import re\n\ndef text_lowercase_underscore(text):\n    patterns = '^[a-z]+_[a-z]+$'\n    if re.search(patterns, text):\n        return True\n    else:\n        return False"}
+{"task_id": "Mbpp/20", "solution": "def is_woodall(x):\n    if x < 1:\n        return False\n    n = 1\n    while True:\n        w = n * (1 << n) - 1\n        if w == x:\n            return True\n        if w > x:\n            return False\n        n += 1"}
+{"task_id": "Mbpp/56", "solution": "def check(n):\n    return n == (2 * int(str(n)[::-1]) - 1)"}
+{"task_id": "Mbpp/57", "solution": "def find_Max_Num(arr):\n    return int(\"\".join(map(str, sorted(arr, reverse=True))))"}
+{"task_id": "Mbpp/59", "solution": "def is_octagonal(n):\n    return 3 * n**2 - 2 * n"}
+{"task_id": "Mbpp/62", "solution": "def smallest_num(xs):\n    return min(xs)"}
+{"task_id": "Mbpp/58", "solution": "def opposite_Signs(x, y):\n    return (x ^ y) < 0"}
+{"task_id": "Mbpp/63", "solution": "def max_difference(test_list):\n    return max(abs(x - y) for x, y in test_list)"}
+{"task_id": "Mbpp/64", "solution": "def subject_marks(marks):\n    return sorted(marks, key=lambda x: x[1])"}
+{"task_id": "Mbpp/65", "solution": "def recursive_list_sum(data_list):\n    total = 0\n    for element in data_list:\n        if isinstance(element, (list, tuple)):\n            total += recursive_list_sum(element)\n        else:\n            total += element\n    return total"}
+{"task_id": "Mbpp/66", "solution": "def pos_count(lst):\n    return sum(1 for x in lst if x > 0)"}
+{"task_id": "Mbpp/61", "solution": "from collections import defaultdict\n\n\ndef count_Substrings(s: str) -> int:\n    count = defaultdict(int)\n    count[0] = 1\n    current_sum = 0\n    ans = 0\n    for char in s:\n        current_sum += int(char) - 1\n        ans += count[current_sum]\n        count[current_sum] += 1\n    return ans"}
+{"task_id": "Mbpp/68", "solution": "def is_Monotonic(A):\n    return all(A[i] <= A[i + 1] for i in range(len(A) - 1)) or all(\n        A[i] >= A[i + 1] for i in range(len(A) - 1)\n    )"}
+{"task_id": "Mbpp/67", "solution": "def bell_number(n):\n    bell = [[0 for _ in range(n + 1)] for _ in range(n + 1)]\n    bell[0][0] = 1\n    for i in range(1, n + 1):\n        bell[i][0] = bell[i - 1][i - 1]\n        for j in range(1, i + 1):\n            bell[i][j] = bell[i - 1][j - 1] + bell[i][j - 1]\n    return bell[n][0]"}
+{"task_id": "Mbpp/69", "solution": "def is_sublist(l, s):\n    if not s:\n        return True\n    n = len(s)\n    return any(l[i : i + n] == s for i in range(len(l) - n + 1))"}
+{"task_id": "Mbpp/70", "solution": "def get_equal(tuples):\n    return len(set(len(t) for t in tuples)) <= 1"}
+{"task_id": "Mbpp/75", "solution": "def find_tuples(test_list, k):\n    return [t for t in test_list if all(x % k == 0 for x in t)]"}
+{"task_id": "Mbpp/72", "solution": "def dif_Square(n):\n    return n % 4 != 2"}
+{"task_id": "Mbpp/71", "solution": "def comb_sort(nums):\n    gap = len(nums)\n    shrink = 1.3\n    sorted = False\n\n    while not sorted:\n        gap = int(gap / shrink)\n        if gap <= 1:\n            gap = 1\n            sorted = True\n\n        i = 0\n        while i + gap < len(nums):\n            if nums[i] > nums[i + gap]:\n                nums[i], nums[i + gap] = nums[i + gap], nums[i]\n                sorted = False\n            i += 1\n\n    return nums"}
+{"task_id": "Mbpp/79", "solution": "def word_len(s):\n    return len(s) % 2 != 0"}
+{"task_id": "Mbpp/74", "solution": "def is_samepatterns(colors, patterns):\n    if len(colors) != len(patterns):\n        return False\n    return len(set(colors)) == len(set(patterns)) == len(set(zip(colors, patterns)))"}
+{"task_id": "Mbpp/80", "solution": "def tetrahedral_number(n):\n    return n * (n + 1) * (n + 2) // 6"}
+{"task_id": "Mbpp/82", "solution": "import math\n\n\ndef volume_sphere(r):\n    return (4 / 3) * math.pi * (r**3)"}
+{"task_id": "Mbpp/77", "solution": "def is_Diff(n):\n    return n % 11 == 0"}
+{"task_id": "Mbpp/85", "solution": "import math\n\ndef surfacearea_sphere(r):\n    return 4 * math.pi * r ** 2"}
+{"task_id": "Mbpp/86", "solution": "def centered_hexagonal_number(n):\n    return 3 * n * (n - 1) + 1"}
+{"task_id": "Mbpp/88", "solution": "def freq_count(list1):\n    freq = {}\n    for item in list1:\n        freq[item] = freq.get(item, 0) + 1\n    return freq"}
+{"task_id": "Mbpp/84", "solution": "def sequence(n):\n    if n <= 0:\n        return 0\n    if n == 1 or n == 2:\n        return 1\n\n    f = [0] * (n + 1)\n    f[1] = 1\n    f[2] = 1\n\n    for i in range(3, n + 1):\n        f[i] = f[f[i - 1]] + f[i - f[i - 1]]\n\n    return f[n]"}
+{"task_id": "Mbpp/89", "solution": "def closest_num(n):\n    return n - 1"}
+{"task_id": "Mbpp/91", "solution": "def find_substring(str_list, sub_str):\n    return any(sub_str in s for s in str_list)"}
+{"task_id": "Mbpp/93", "solution": "def power(a, b):\n    return a ** b"}
+{"task_id": "Mbpp/90", "solution": "def len_log(list1):\n    return max(len(x) for x in list1)"}
+{"task_id": "Mbpp/94", "solution": "def index_minimum(test_list):\n    return min(test_list, key=lambda x: x[1])[0]"}
+{"task_id": "Mbpp/92", "solution": "def is_undulating(n):\n    s = str(n)\n    if len(s) < 3:\n        return False\n    if s[0] == s[1]:\n        return False\n    for i in range(2, len(s)):\n        if s[i] != s[i % 2]:\n            return False\n    return True"}
+{"task_id": "Mbpp/96", "solution": "def divisor(n):\n    if n <= 0:\n        return 0\n    count = 0\n    for i in range(1, int(n**0.5) + 1):\n        if n % i == 0:\n            if i * i == n:\n                count += 1\n            else:\n                count += 2\n    return count"}
+{"task_id": "Mbpp/97", "solution": "from collections import Counter\n\n\ndef frequency_lists(list_of_lists):\n    return dict(Counter(item for sublist in list_of_lists for item in sublist))"}
+{"task_id": "Mbpp/95", "solution": "def Find_Min_Length(lst):\n    return min(len(x) for x in lst)"}
+{"task_id": "Mbpp/99", "solution": "def decimal_to_binary(n):\n    return bin(n)[2:]"}
+{"task_id": "Mbpp/98", "solution": "def multiply_num(numbers):\n    product = 1\n    for num in numbers:\n        product *= num\n    return product / len(numbers)"}
+{"task_id": "Mbpp/101", "solution": "def kth_element(arr, k):\n    return arr[k - 1]"}
+{"task_id": "Mbpp/102", "solution": "def snake_to_camel(word):\n    return \"\".join(x.capitalize() for x in word.split(\"_\"))"}
+{"task_id": "Mbpp/87", "solution": "def merge_dictionaries_three(dict1, dict2, dict3):\n    return {**dict1, **dict2, **dict3}"}
+{"task_id": "Mbpp/104", "solution": "def sort_sublists(input_list):\n    return [sorted(sublist) for sublist in input_list]"}
+{"task_id": "Mbpp/100", "solution": "def next_smallest_palindrome(num):\n    num += 1\n    while str(num) != str(num)[::-1]:\n        num += 1\n    return num"}
+{"task_id": "Mbpp/106", "solution": "def add_lists(test_list, test_tup):\n    return test_tup + tuple(test_list)"}
+{"task_id": "Mbpp/108", "solution": "def merge_sorted_list(list1, list2, list3):\n    return sorted(list1 + list2 + list3)"}
+{"task_id": "Mbpp/105", "solution": "def count(lst):\n    return lst.count(True)"}
+{"task_id": "Mbpp/111", "solution": "def common_in_nested_lists(nested_lists):\n    if not nested_lists:\n        return []\n    return list(set.intersection(*map(set, nested_lists)))"}
+{"task_id": "Mbpp/116", "solution": "def tuple_to_int(nums):\n    return int(\"\".join(map(str, nums)))"}
+{"task_id": "Mbpp/113", "solution": "def check_integer(text):\n    text = text.strip()\n    if not text:\n        return False\n    if text[0] in (\"+\", \"-\"):\n        return text[1:].isdigit()\n    return text.isdigit()"}
+{"task_id": "Mbpp/109", "solution": "def odd_Equivalent(s, n):\n    count = 0\n    for i in range(n):\n        if s[i] == \"1\":\n            count += 1\n    return count"}
+{"task_id": "Mbpp/103", "solution": "```python\ndef eulerian_num(n, m):\n    if m >= n or m < 0:\n        return 0\n    dp = [[0] * (m + 1) for _ in range(n + 1)]\n    for i"}
+{"task_id": "Mbpp/118", "solution": "def string_to_list(string):\n    return string.split(\" \")"}
+{"task_id": "Mbpp/119", "solution": "def search(arr):\n    low, high = 0, len(arr) - 1\n    while low < high:\n        mid = (low + high) // 2\n        if mid % 2 == 1:\n            mid -= 1\n        if arr[mid] == arr[mid + 1]:\n            low = mid + 2\n        else:\n            high = mid\n    return arr[low]"}
+{"task_id": "Mbpp/120", "solution": "import math\n\n\ndef max_product_tuple(list1):\n    return max(abs(x * y) for x, y in list1)"}
+{"task_id": "Mbpp/123", "solution": "def amicable_numbers_sum(limit):\n    def sum_divisors(n):\n        if n <= 1:\n            return 0\n        total = 1\n        for i in range(2, int(n**0.5) + 1):\n            if n % i == 0:\n                total += i\n                if i * i != n:\n                    total += n // i\n        return total\n\n    total_sum = 0\n    for a in range(1, limit + 1):\n        b = sum_divisors(a)\n        if b != a and sum_divisors(b) == a:\n            total_sum += a\n\n    return total_sum"}
+{"task_id": "Mbpp/125", "solution": "def find_length(string: str) -> int:\n    max_diff = -1\n    current = 0\n    for char in string:\n        current += 1 if char == \"0\" else -1\n        if current > max_diff:\n            max_diff = current\n        if current < 0:\n            current = 0\n    return max_diff"}
+{"task_id": "Mbpp/127", "solution": "def multiply_int(x, y):\n    return x * y"}
+{"task_id": "Mbpp/128", "solution": "def long_words(n, words):\n    if isinstance(words, str):\n        words = words.split()\n    return [word for word in words if len(word) > n]"}
+{"task_id": "Mbpp/126", "solution": "import math\n\n\ndef sum(a, b):\n    g = math.gcd(a, b)\n    total = 0\n    for i in range(1, int(g**0.5) + 1):\n        if g % i == 0:\n            total += i\n            if i * i != g:\n                total += g // i\n    return total"}
+{"task_id": "Mbpp/131", "solution": "def reverse_vowels(s: str) -> str:\n    vowels = set(\"aeiouAEIOU\")\n    s_list = list(s)\n    i, j = 0, len(s) - 1\n    while i < j:\n        while i < j and s_list[i] not in vowels:\n            i += 1\n        while i < j and s_list[j] not in vowels:\n            j -= 1\n        if i < j:\n            s_list[i], s_list[j] = s_list[j], s_list[i]\n            i += 1\n            j -= 1\n    return \"\".join(s_list)"}
+{"task_id": "Mbpp/130", "solution": "from collections import Counter\n\n\ndef max_occurrences(nums):\n    if not nums:\n        return None\n    return Counter(nums).most_common(1)[0][0]"}
+{"task_id": "Mbpp/132", "solution": "def tup_string(tup):\n    return \"\".join(tup)"}
+{"task_id": "Mbpp/133", "solution": "def sum_negativenum(nums):\n    return sum(x for x in nums if x < 0)"}
+{"task_id": "Mbpp/135", "solution": "def hexagonal_num(n):\n    return n * (2 * n - 1)"}
+{"task_id": "Mbpp/137", "solution": "def zero_count(nums):\n    zeroes = nums.count(0)\n    non_zeroes = len(nums) - zeroes\n    return zeroes / non_zeroes if non_zeroes != 0 else 0.0"}
+{"task_id": "Mbpp/129", "solution": "def magic_square_test(my_matrix):\n    n = len(my_matrix)\n    target_sum = sum(my_matrix[0])\n\n    # Check rows\n    for row in my_matrix:\n        if sum(row) != target_sum:\n            return False\n\n    # Check columns\n    for col in range(n):\n        if sum(my_matrix[row][col] for row in range(n)) != target_sum:\n            return False\n\n    # Check primary diagonal\n    if sum(my_matrix[i][i] for i in range(n)) != target_sum:\n        return False\n\n    # Check secondary diagonal\n    if sum(my_matrix[i][n - 1 - i] for i in range(n)) != target_sum:\n        return False\n\n    return True"}
+{"task_id": "Mbpp/139", "solution": "import math\n\n\ndef circle_circumference(r):\n    return 2 * math.pi * r"}
+{"task_id": "Mbpp/140", "solution": "def extract_singly(test_list):\n    res = set()\n    for sub in test_list:\n        for val in sub:\n            res.add(val)\n    return res"}
+{"task_id": "Mbpp/124", "solution": "import cmath\n\n\ndef angle_complex(a, b=0):\n    if isinstance(b, complex):\n        return cmath.phase(a + b)\n    return cmath.phase(complex(a, b))"}
+{"task_id": "Mbpp/138", "solution": "def is_Sum_Of_Powers_Of_Two(n):\n    return n > 0 and n % 2 == 0"}
+{"task_id": "Mbpp/142", "solution": "def count_samepair(list1, list2, list3):\n    return sum(x == y == z for x, y, z in zip(list1, list2, list3))"}
+{"task_id": "Mbpp/141", "solution": "def pancake_sort(arr):\n    cur_size = len(arr)\n    while cur_size > 1:\n        mi = 0\n        for i in range(1, cur_size):\n            if arr[i] > arr[mi]:\n                mi = i\n        if mi != cur_size - 1:\n            arr[: mi + 1] = reversed(arr[: mi + 1])\n            arr[:cur_size] = reversed(arr[:cur_size])\n        cur_size -= 1\n    return arr"}
+{"task_id": "Mbpp/145", "solution": "def max_Abs_Diff(arr):\n    return max(arr) - min(arr)"}
+{"task_id": "Mbpp/161", "solution": "def remove_elements(list1, list2):\n    try:\n        excluded = set(list2)\n        return [x for x in list1 if x not in excluded]\n    except TypeError:\n        return [x for x in list1 if x not in list2]"}
+{"task_id": "Mbpp/165", "solution": "def count_char_position(s: str) -> int:\n    return sum(\n        1\n        for i, char in enumerate(s)\n        if char.isalpha() and ord(char.lower()) - ord(\"a\") == i\n    )"}
+{"task_id": "Mbpp/166", "solution": "def find_even_pair(A):\n    evens = sum(1 for x in A if x % 2 == 0)\n    odds = len(A) - evens\n    return evens * (evens - 1) // 2 + odds * (odds - 1) // 2"}
+{"task_id": "Mbpp/162", "solution": "def sum_series(n):\n    return sum(range(n, 0, -2))"}
+{"task_id": "Mbpp/167", "solution": "def next_power_of_2(n):\n    if n <= 1:\n        return 1\n    return 1 << (n - 1).bit_length()"}
+{"task_id": "Mbpp/168", "solution": "def frequency(a, x):\n    return a.count(x)"}
+{"task_id": "Mbpp/170", "solution": "def sum_range_list(nums, m, n):\n    return sum(nums[m : n + 1])"}
+{"task_id": "Mbpp/171", "solution": "def perimeter_pentagon(side_length):\n    return 5 * side_length"}
+{"task_id": "Mbpp/172", "solution": "def count_occurance(s: str) -> int:\n    return s.count(\"std\")"}
+{"task_id": "Mbpp/222", "solution": "def check_type(test_tuple):\n    return len(set(type(i) for i in test_tuple)) <= 1"}
+{"task_id": "Mbpp/224", "solution": "def count_Set_Bits(n):\n    return bin(n).count(\"1\")"}
+{"task_id": "Mbpp/226", "solution": "def odd_values_string(s):\n    return s[::2]"}
+{"task_id": "Mbpp/227", "solution": "def min_of_three(a, b, c):\n    return min(a, b, c)"}
+{"task_id": "Mbpp/230", "solution": "def replace_blank(string: str, char: str) -> str:\n    return string.replace(\" \", char)"}
+{"task_id": "Mbpp/223", "solution": "def is_majority(arr, n, x):\n    return arr.count(x) > n / 2"}
+{"task_id": "Mbpp/232", "solution": "import heapq\n\n\ndef larg_nnum(nums, n):\n    return heapq.nlargest(n, nums)"}
+{"task_id": "Mbpp/234", "solution": "def volume_cube(side_length):\n    return side_length**3"}
+{"task_id": "Mbpp/233", "solution": "import math\n\ndef lateralsuface_cylinder(r, h):\n    return 2 * math.pi * r * h"}
+{"task_id": "Mbpp/160", "solution": "def find_solution(a, b, n):\n    if a == 0 and b == 0:\n        return (0, 0) if n == 0 else None\n\n    def extended_gcd(a, b):\n        if b == 0:\n            return a, 1, 0\n        g, x, y = extended_gcd(b, a % b)\n        return g, y, x - (a // b) * y\n\n    g, x0, y0 = extended_gcd(abs(a), abs(b))\n    if n % g != 0:\n        return None\n\n    x = x0 * (n // g)\n    y = y0 * (n // g)\n\n    if a < 0:\n        x = -x\n    if b < 0:\n        y = -y\n\n    if b != 0:\n        step = abs(b // g)\n        x = x % step\n        y = (n - a * x) // b\n    else:\n        step = abs(a // g)\n        y = y % step\n        x = (n - b * y) // a\n\n    return (x, y)"}
+{"task_id": "Mbpp/237", "solution": "from collections import Counter\n\n\ndef check_occurences(test_list):\n    return dict(Counter(tuple(sorted(x)) for x in test_list))"}
+{"task_id": "Mbpp/238", "solution": "def number_of_substrings(str: str) -> int:\n    n = len(str)\n    return n * (n + 1) // 2"}
+{"task_id": "Mbpp/242", "solution": "def count_charac(s):\n    return len(s)"}
+{"task_id": "Mbpp/239", "solution": "def get_total_number_of_sequences(m, n):\n    if m < (1 << (n - 1)):\n        return 0\n    if n == 1:\n        return m\n    return get_total_number_of_sequences(m - 1, n) + get_total_number_of_sequences(m // 2, n - 1)"}
+{"task_id": "Mbpp/240", "solution": "def replace_list(list1, list2):\n    list1[-1:] = list2\n    return list1"}
+{"task_id": "Mbpp/244", "solution": "import math\n\ndef next_Perfect_Square(N):\n    if N < 0:\n        return 0\n    next_n = math.isqrt(N) + 1\n    return next_n * next_n"}
+{"task_id": "Mbpp/250", "solution": "def count_X(tup, x):\n    return tup.count(x)"}
+{"task_id": "Mbpp/235", "solution": "def even_bit_set_number(n):\n    count = 0\n    res = n\n    temp = n\n    while temp > 0:\n        if count % 2 == 1:\n            res |= 1 << count\n        count += 1\n        temp >>= 1\n    return res"}
+{"task_id": "Mbpp/245", "solution": "def max_sum(arr):\n    n = len(arr)\n    if n == 0:\n        return 0\n\n    msis = list(arr)\n    for i in range(1, n):\n        for j in range(i):\n            if arr[i] > arr[j] and msis[i] < msis[j] + arr[i]:\n                msis[i] = msis[j] + arr[i]\n\n    msds = list(arr)\n    for i in range(n - 2, -1, -1):\n        for j in range(n - 1, i, -1):\n            if arr[i] > arr[j] and msds[i] < msds[j] + arr[i]:\n                msds[i] = msds[j] + arr[i]\n\n    max_val = 0\n    for i in range(n):\n        max_val = max(max_val, msis[i] + msds[i] - arr[i])\n\n    return max_val"}
+{"task_id": "Mbpp/251", "solution": "def insert_element(lst, element):\n    result = []\n    for item in lst:\n        result.append(element)\n        result.append(item)\n    return result"}
+{"task_id": "Mbpp/255", "solution": "from itertools import combinations_with_replacement\n\n\ndef combinations_colors(lst, n):\n    return list(combinations_with_replacement(lst, n))"}
+{"task_id": "Mbpp/252", "solution": "import cmath\n\ndef convert(cn):\n    return cmath.polar(cn)"}
+{"task_id": "Mbpp/247", "solution": "def lps(s: str) -> int:\n    n = len(s)\n    if n == 0:\n        return 0\n\n    dp = [[0] * n for _ in range(n)]\n\n    for i in range(n - 1, -1, -1):\n        dp[i][i] = 1\n        for j in range(i + 1, n):\n            if s[i] == s[j]:\n                dp[i][j] = dp[i + 1][j - 1] + 2\n            else:\n                dp[i][j] = max(dp[i + 1][j], dp[i][j - 1])\n\n    return dp[0][n - 1]"}
+{"task_id": "Mbpp/253", "solution": "def count_integer(lst):\n    return sum(1 for x in lst if type(x) is int)"}
+{"task_id": "Mbpp/257", "solution": "def swap_numbers(a, b):\n    return (b, a)"}
+{"task_id": "Mbpp/259", "solution": "def maximize_elements(test_tup1, test_tup2):\n    return tuple(\n        tuple(max(a, b) for a, b in zip(sub1, sub2))\n        for sub1, sub2 in zip(test_tup1, test_tup2)\n    )"}
+{"task_id": "Mbpp/262", "solution": "def split_two_parts(lst, L):\n    return (lst[:L], lst[L:])"}
+{"task_id": "Mbpp/256", "solution": "def count_Primes_nums(n):\n    limit = int(n)\n    if limit == n:\n        limit -= 1\n    if limit < 2:\n        return 0\n    sieve = [True] * (limit + 1)\n    sieve[0] = sieve[1] = False\n    for i in range(2, int(limit**0.5) + 1):\n        if sieve[i]:\n            for j in range(i * i, limit + 1, i):\n                sieve[j] = False\n    return sum(sieve)"}
+{"task_id": "Mbpp/261", "solution": "def division_elements(test_tup1, test_tup2):\n    return tuple(a // b for a, b in zip(test_tup1, test_tup2))"}
+{"task_id": "Mbpp/266", "solution": "def lateralsurface_cube(side_length):\n    return 4 * (side_length ** 2)"}
+{"task_id": "Mbpp/265", "solution": "def list_split(l, n):\n    return [l[i::n] for i in range(n)]"}
+{"task_id": "Mbpp/268", "solution": "def find_star_num(n):\n    return 6 * n * (n - 1) + 1"}
+{"task_id": "Mbpp/267", "solution": "def square_Sum(n):\n    return n * (4 * n**2 - 1) // 3"}
+{"task_id": "Mbpp/269", "solution": "def ascii_value(char):\n    \"\"\"Write a function to find the ascii value of a character.\"\"\"\n    return ord(char)"}
+{"task_id": "Mbpp/270", "solution": "def sum_even_and_even_index(arr):\n    return sum(x for x in arr[::2] if x % 2 == 0)"}
+{"task_id": "Mbpp/260", "solution": "def newman_prime(n):\n    if n == 0 or n == 1:\n        return 1\n    a, b = 1, 1\n    for _ in range(2, n + 1):\n        a, b = b, 2 * b + a\n    return b"}
+{"task_id": "Mbpp/271", "solution": "def even_Power_Sum(n):\n    return sum((2 * i) ** 5 for i in range(1, n + 1))"}
+{"task_id": "Mbpp/272", "solution": "def rear_extract(test_list):\n    return [t[-1] for t in test_list]"}
+{"task_id": "Mbpp/273", "solution": "def substract_elements(t1, t2):\n    return tuple(a - b for a, b in zip(t1, t2))"}
+{"task_id": "Mbpp/276", "solution": "import math\n\n\ndef volume_cylinder(radius, height):\n    return math.pi * (radius**2) * height"}
+{"task_id": "Mbpp/277", "solution": "def dict_filter(d, n):\n    return {k: v for k, v in d.items() if v >= n}"}
+{"task_id": "Mbpp/274", "solution": "def even_binomial_Coeff_Sum(n):\n    return 1 << (n - 1)"}
+{"task_id": "Mbpp/278", "solution": "def count_first_elements(test_tup):\n    count = 0\n    for elem in test_tup:\n        if isinstance(elem, tuple):\n            break\n        count += 1\n    return count"}
+{"task_id": "Mbpp/280", "solution": "def sequential_search(dlist, item):\n    for index, val in enumerate(dlist):\n        if val == item:\n            return True, index\n    return False, -1"}
+{"task_id": "Mbpp/264", "solution": "def dog_age(h_age):\n    if h_age <= 2:\n        d_age = h_age * 10.5\n    else:\n        d_age = 21 + (h_age - 2) * 4\n    return d_age"}
+{"task_id": "Mbpp/279", "solution": "def is_num_decagonal(n):\n    return 4 * n * n - 3 * n"}
+{"task_id": "Mbpp/282", "solution": "def sub_list(nums1, nums2):\n    return [a - b for a, b in zip(nums1, nums2)]"}
+{"task_id": "Mbpp/281", "solution": "def all_unique(test_list):\n    return len(test_list) == len(set(test_list))"}
+{"task_id": "Mbpp/284", "solution": "def check_element(lst, element):\n    return all(v == element for v in lst)"}
+{"task_id": "Mbpp/283", "solution": "from collections import Counter\n\n\ndef validate(n: int) -> bool:\n    s = str(abs(n))\n    counts = Counter(s)\n    return all(count <= int(digit) for digit, count in counts.items())"}
+{"task_id": "Mbpp/287", "solution": "def square_Sum(n):\n    return (2 * n * (n + 1) * (2 * n + 1)) // 3"}
+{"task_id": "Mbpp/290", "solution": "def max_length(list1):\n    max_list = max(list1, key=len)\n    return (len(max_list), max_list)"}
+{"task_id": "Mbpp/292", "solution": "def find(a, b):\n    return a // b"}
+{"task_id": "Mbpp/294", "solution": "def max_val(listval):\n    return max(x for x in listval if isinstance(x, (int, float)))"}
+{"task_id": "Mbpp/293", "solution": "import math\n\n\ndef otherside_rightangle(w, h):\n    return math.hypot(w, h)"}
+{"task_id": "Mbpp/285", "solution": "import re\n\n\ndef text_match_two_three(text):\n    patterns = \"ab{2,3}\"\n    if re.search(patterns, text):\n        return True\n    else:\n        return False"}
+{"task_id": "Mbpp/299", "solution": "from collections import defaultdict\n\n\ndef max_aggregate(data):\n    aggregated = defaultdict(int)\n    for key, value in data:\n        aggregated[key] += value\n    return max(aggregated.items(), key=lambda x: x[1])"}
+{"task_id": "Mbpp/297", "solution": "def flatten_list(nested_list):\n    result = []\n    for item in nested_list:\n        if isinstance(item, list):\n            result.extend(flatten_list(item))\n        else:\n            result.append(item)\n    return result"}
+{"task_id": "Mbpp/296", "solution": "def get_Inv_Count(arr, n=None):\n    if n is None:\n        n = len(arr)\n    inv_count = 0\n    for i in range(n):\n        for j in range(i + 1, n):\n            if arr[i] > arr[j]:\n                inv_count += 1\n    return inv_count"}
+{"task_id": "Mbpp/300", "solution": "import math\n\n\ndef count_binary_seq(n):\n    return math.comb(2 * n, n)"}
+{"task_id": "Mbpp/301", "solution": "def dict_depth(d):\n    if not isinstance(d, dict):\n        return 0\n    if not d:\n        return 1\n    return 1 + max(dict_depth(v) for v in d.values())"}
+{"task_id": "Mbpp/305", "solution": "import re\n\n\ndef start_withp(words):\n    for w in words:\n        m = re.match(r\"(P\\w+)\\s(P\\w+)\", w)\n        if m:\n            return m.groups()"}
+{"task_id": "Mbpp/286", "solution": "```python\ndef max_sub_array_sum_repeated(a, n, k):\n    def kadane(arr):\n        max_so_far = -float(\"inf\")\n        curr_max = 0\n        for x in arr:"}
+{"task_id": "Mbpp/309", "solution": "def maximum(a, b):\n    return max(a, b)"}
+{"task_id": "Mbpp/308", "solution": "def large_product(nums1, nums2, n):\n    return sorted((x * y for x in nums1 for y in nums2), reverse=True)[:n]"}
+{"task_id": "Mbpp/312", "solution": "import math\n\n\ndef volume_cone(r, h):\n    return (1 / 3) * math.pi * (r**2) * h"}
+{"task_id": "Mbpp/388", "solution": "def highest_Power_of_2(n):\n    if n <= 0:\n        return 0\n    return 1 << (n.bit_length() - 1)"}
+{"task_id": "Mbpp/310", "solution": "def string_to_tuple(str1):\n    return tuple(x for x in str1 if not x.isspace())"}
+{"task_id": "Mbpp/390", "solution": "def add_string(lst, string):\n    return [string.format(item) for item in lst]"}
+{"task_id": "Mbpp/389", "solution": "def find_lucas(n):\n    if n == 0:\n        return 2\n    if n == 1:\n        return 1\n    a, b = 2, 1\n    for _ in range(2, n + 1):\n        a, b = b, a + b\n    return b"}
+{"task_id": "Mbpp/391", "solution": "def convert_list_dictionary(l1, l2, l3):\n    return [{a: {b: c}} for a, b, c in zip(l1, l2, l3)]"}
+{"task_id": "Mbpp/394", "solution": "def check_distinct(test_tup):\n    return len(test_tup) == len(set(test_tup))"}
+{"task_id": "Mbpp/392", "solution": "def get_max_sum(n):\n    memo = {}\n\n    def f(x):\n        if x <= 0:\n            return 0\n        if x in memo:\n            return memo[x]\n        res = max(x, f(x // 2) + f(x // 3) + f(x // 4) + f(x // 5))\n        memo[x] = res\n        return res\n\n    return f(n)"}
+{"task_id": "Mbpp/306", "solution": "def max_sum_increasing_subseq(a, n, i, k):\n    dp = [a[j] for j in range(i + 1)]\n\n    for j in range(i + 1):\n        for m in range(j):\n            if a[m] < a[j]:\n                dp[j] = max(dp[j], dp[m] + a[j])\n\n    max_sum = 0\n    for j in range(i + 1):\n        if a[j] < a[k]:\n            max_sum = max(max_sum, dp[j])\n\n    return max_sum + a[k]"}
+{"task_id": "Mbpp/395", "solution": "from collections import Counter\n\n\ndef first_non_repeating_character(s):\n    counts = Counter(s)\n    for char in s:\n        if counts[char] == 1:\n            return char\n    return None"}
+{"task_id": "Mbpp/404", "solution": "def minimum(a, b):\n    return a if a < b else b"}
+{"task_id": "Mbpp/405", "solution": "def check_tuplex(tuplex, element):\n    return element in tuplex"}
+{"task_id": "Mbpp/406", "solution": "def find_Parity(x):\n    return bin(x).count(\"1\") % 2 != 0"}
+{"task_id": "Mbpp/397", "solution": "def median_numbers(a, b, c):\n    return float(sorted([a, b, c])[1])"}
+{"task_id": "Mbpp/398", "solution": "def sum_of_digits(nums):\n    return sum(int(c) for c in str(nums) if c.isdigit())"}
+{"task_id": "Mbpp/311", "solution": "def set_left_most_unset_bit(n):\n    if not (n & (n + 1)):\n        return n\n    pos = 0\n    temp = n\n    while temp > 0:\n        temp >>= 1\n        pos += 1\n    for i in range(pos - 1, -1, -1):\n        if not (n & (1 << i)):\n            return n | (1 << i)\n    return n"}
+{"task_id": "Mbpp/409", "solution": "def min_product_tuple(list1):\n    return min(x * y for x, y in list1)"}
+{"task_id": "Mbpp/412", "solution": "def remove_odd(l):\n    return [x for x in l if x % 2 == 0]"}
+{"task_id": "Mbpp/413", "solution": "def extract_nth_element(test_list, n):\n    return [item[n] for item in test_list]"}
+{"task_id": "Mbpp/410", "solution": "def min_val(listval):\n    return min(i for i in listval if isinstance(i, (int, float)) and not isinstance(i, bool))"}
+{"task_id": "Mbpp/414", "solution": "def overlapping(list1, list2):\n    for item in list1:\n        if item in list2:\n            return True\n    return False"}
+{"task_id": "Mbpp/418", "solution": "def Find_Max(lst):\n    return max(lst, key=len)"}
+{"task_id": "Mbpp/419", "solution": "def round_and_sum(nums):\n    return sum(round(x) for x in nums) * len(nums)"}
+{"task_id": "Mbpp/420", "solution": "def cube_Sum(n):\n    return 2 * (n**2) * ((n + 1) ** 2)"}
+{"task_id": "Mbpp/421", "solution": "def concatenate_tuple(test_tup, delimiter=\"-\"):\n    return delimiter.join(map(str, test_tup))"}
+{"task_id": "Mbpp/422", "solution": "def find_Average_Of_Cube(n):\n    return n * (n + 1) ** 2 / 4"}
+{"task_id": "Mbpp/424", "solution": "def extract_rear(test_tuple):\n    return [sub[-1] for sub in test_tuple]"}
+{"task_id": "Mbpp/426", "solution": "def filter_oddnumbers(nums):\n    return [num for num in nums if num % 2 != 0]"}
+{"task_id": "Mbpp/425", "solution": "def count_element_in_list(list_of_sublists, element):\n    return sum(1 for sublist in list_of_sublists if element in sublist)"}
+{"task_id": "Mbpp/429", "solution": "def and_tuples(test_tup1, test_tup2):\n    return tuple(x & y for x, y in zip(test_tup1, test_tup2))"}
+{"task_id": "Mbpp/427", "solution": "def change_date_format(dt: str) -> str:\n    return \"-\".join(dt.split(\"-\")[::-1])"}
+{"task_id": "Mbpp/428", "solution": "def shell_sort(my_list):\n    n = len(my_list)\n    gap = n // 2\n    while gap > 0:\n        for i in range(gap, n):\n            temp = my_list[i]\n            j = i\n            while j >= gap and my_list[j - gap] > temp:\n                my_list[j] = my_list[j - gap]\n                j -= gap\n            my_list[j] = temp\n        gap //= 2\n    return my_list"}
+{"task_id": "Mbpp/433", "solution": "def check_greater(arr, num):\n    return all(num > x for x in arr)"}
+{"task_id": "Mbpp/432", "solution": "def median_trapezium(base1, base2, height=0):\n    return (base1 + base2) / 2"}
+{"task_id": "Mbpp/415", "solution": "def max_Product(arr):\n    arr_len = len(arr)\n    if arr_len < 2:\n        return None\n    x = arr[0]\n    y = arr[1]\n    for i in range(arr_len):\n        for j in range(i + 1, arr_len):\n            if arr[i] * arr[j] > x * y:\n                x = arr[i]\n                y = arr[j]\n    return (x, y)"}
+{"task_id": "Mbpp/435", "solution": "def last_Digit(n):\n    return abs(n) % 10"}
+{"task_id": "Mbpp/436", "solution": "def neg_nos(numbers):\n    return [num for num in numbers if num < 0]"}
+{"task_id": "Mbpp/439", "solution": "def multiple_to_single(L):\n    return int(\"\".join(map(str, L)))"}
+{"task_id": "Mbpp/437", "solution": "def remove_odd(str1):\n    return str1[1::2]"}
+{"task_id": "Mbpp/441", "solution": "def surfacearea_cube(side):\n    return 6 * side * side"}
+{"task_id": "Mbpp/445", "solution": "def index_multiplication(test_tup1, test_tup2):\n    return tuple(\n        tuple(a * b for a, b in zip(t1, t2))\n        for t1, t2 in zip(test_tup1, test_tup2)\n    )"}
+{"task_id": "Mbpp/440", "solution": "import re\n\n\ndef find_adverb_position(text):\n    for m in re.finditer(r\"\\w+ly\", text):\n        return (m.start(), m.end(), m.group(0))"}
+{"task_id": "Mbpp/447", "solution": "def cube_nums(nums):\n    return [x**3 for x in nums]"}
+{"task_id": "Mbpp/430", "solution": "def parabola_directrix(a, b, c):\n    directrix = int(c - ((b * b) + 1) * 4 * a)\n    return directrix"}
+{"task_id": "Mbpp/450", "solution": "def extract_string(str_list, l):\n    return [s for s in str_list if len(s) == l]"}
+{"task_id": "Mbpp/446", "solution": "def count_Occurrence(tup, lst):\n    count = 0\n    for item in tup:\n        if item in lst:\n            count += 1\n    return count"}
+{"task_id": "Mbpp/448", "solution": "def cal_sum(n):\n    if n < 0:\n        return 0\n    if n == 0:\n        return 3\n    if n == 1:\n        return 3\n    if n == 2:\n        return 5\n\n    p0, p1, p2 = 3, 0, 2\n    total = p0 + p1 + p2\n    for _ in range(3, n + 1):\n        p_next = p1 + p0\n        total += p_next\n        p0, p1, p2 = p1, p2, p_next\n    return total"}
+{"task_id": "Mbpp/451", "solution": "def remove_whitespaces(text: str) -> str:\n    return \"\".join(text.split())"}
+{"task_id": "Mbpp/456", "solution": "def reverse_string_list(stringlist):\n    return [s[::-1] for s in stringlist]"}
+{"task_id": "Mbpp/455", "solution": "def check_monthnumb_number(monthnum2):\n    return monthnum2 in (1, 3, 5, 7, 8, 10, 12)"}
+{"task_id": "Mbpp/457", "solution": "def Find_Min(lst):\n    return min(lst, key=len)"}
+{"task_id": "Mbpp/453", "solution": "def sumofFactors(n):\n    if n % 2 != 0:\n        return 0\n    res = 0\n    for i in range(1, int(n**0.5) + 1):\n        if n % i == 0:\n            if i % 2 == 0:\n                res += i\n            if (n // i) != i and (n // i) % 2 == 0:\n                res += n // i\n    return res"}
+{"task_id": "Mbpp/458", "solution": "def rectangle_area(length, width):\n    return length * width"}
+{"task_id": "Mbpp/460", "solution": "def Extract(lst):\n    return [sublist[0] for sublist in lst]"}
+{"task_id": "Mbpp/459", "solution": "import re\n\ndef remove_uppercase(s: str) -> str:\n    return re.sub(r'[A-Z]+', '', s)"}
+{"task_id": "Mbpp/462", "solution": "def combinations_list(lst):\n    res = [[]]\n    for item in lst:\n        res += [[item] + sub for sub in res]\n    return res"}
+{"task_id": "Mbpp/454", "solution": "import re\n\n\ndef text_match_wordz(text):\n    patterns = r\"\\w*z.\\w*\"\n    if re.search(patterns, text):\n        return True\n    else:\n        return False"}
+{"task_id": "Mbpp/470", "solution": "def add_pairwise(t):\n    return tuple(a + b for a, b in zip(t, t[1:]))"}
+{"task_id": "Mbpp/471", "solution": "def find_remainder(arr, n):\n    product = 1\n    for num in arr:\n        product = (product * (num % n)) % n\n    return product"}
+{"task_id": "Mbpp/463", "solution": "def max_subarray_product(nums):\n    if not nums:\n        return 0\n\n    max_so_far = nums[0]\n    min_so_far = nums[0]\n    result = nums[0]\n\n    for i in range(1, len(nums)):\n        curr = nums[i]\n        temp_max = max(curr, max_so_far * curr, min_so_far * curr)\n        min_so_far = min(curr, max_so_far * curr, min_so_far * curr)\n        max_so_far = temp_max\n        result = max(result, max_so_far)\n\n    return result"}
+{"task_id": "Mbpp/465", "solution": "def drop_empty(d):\n    return {k: v for k, v in d.items() if v is not None}"}
+{"task_id": "Mbpp/472", "solution": "def check_Consecutive(l):\n    if not l:\n        return True\n    return sorted(l) == list(range(min(l), max(l) + 1))"}
+{"task_id": "Mbpp/475", "solution": "def sort_counter(dict1):\n    return sorted(dict1.items(), key=lambda x: x[1], reverse=True)"}
+{"task_id": "Mbpp/476", "solution": "def big_sum(nums):\n    return min(nums) + max(nums)"}
+{"task_id": "Mbpp/477", "solution": "def is_lower(string: str) -> str:\n    return string.lower()"}
+{"task_id": "Mbpp/468", "solution": "```python\ndef max_product(arr, n=None):\n    if not arr:\n        return 0\n    n = len(arr) if n is None else n\n    max_prod = arr[0]\n    curr_prod = arr[0"}
+{"task_id": "Mbpp/478", "solution": "import re\n\ndef remove_lowercase(text: str) -> str:\n    return re.sub(r'[a-z]+', '', text)"}
+{"task_id": "Mbpp/479", "solution": "def first_Digit(n):\n    return int(str(abs(n))[0])"}
+{"task_id": "Mbpp/473", "solution": "def tuple_intersection(test_list1, test_list2):\n    set1 = {tuple(sorted(ele)) for ele in test_list1}\n    set2 = {tuple(sorted(ele)) for ele in test_list2}\n    return set1 & set2"}
+{"task_id": "Mbpp/554", "solution": "def Split(numbers):\n    return [x for x in numbers if x % 2 != 0]"}
+{"task_id": "Mbpp/557", "solution": "def toggle_string(s: str) -> str:\n    return s.swapcase()"}
+{"task_id": "Mbpp/474", "solution": "def replace_char(s, old, new):\n    return s.replace(old, new)"}
+{"task_id": "Mbpp/555", "solution": "def difference(n):\n    s = n * (n + 1) // 2\n    return s**2 - s"}
+{"task_id": "Mbpp/556", "solution": "def find_Odd_Pair(A, N):\n    odd_count = sum(1 for x in A if x % 2 != 0)\n    even_count = N - odd_count\n    return odd_count * even_count"}
+{"task_id": "Mbpp/560", "solution": "def union_elements(test_tup1, test_tup2):\n    return tuple(sorted(set(test_tup1 + test_tup2)))"}
+{"task_id": "Mbpp/562", "solution": "def Find_Max_Length(lst):\n    if not lst:\n        return 0\n    return max(len(sublist) for sublist in lst)"}
+{"task_id": "Mbpp/559", "solution": "def max_sub_array_sum(a, size=None):\n    if size is None:\n        size = len(a)\n    max_so_far = a[0]\n    curr_max = a[0]\n    for i in range(1, size):\n        curr_max = max(a[i], curr_max + a[i])\n        max_so_far = max(max_so_far, curr_max)\n    return max_so_far"}
+{"task_id": "Mbpp/563", "solution": "import re\n\n\ndef extract_values(text):\n    return re.findall(r'\"(.*?)\"', text)"}
+{"task_id": "Mbpp/565", "solution": "def split(word):\n    return list(word)"}
+{"task_id": "Mbpp/566", "solution": "def sum_digits(n):\n    return sum(int(digit) for digit in str(n))"}
+{"task_id": "Mbpp/564", "solution": "from collections import Counter\n\n\ndef count_Pairs(arr, n=None):\n    if n is None:\n        n = len(arr)\n    counts = Counter(arr[:n])\n    total_pairs = n * (n - 1) // 2\n    equal_pairs = sum(c * (c - 1) // 2 for c in counts.values())\n    return total_pairs - equal_pairs"}
+{"task_id": "Mbpp/569", "solution": "def sort_sublists(input_list):\n    return [sorted(sublist) for sublist in input_list]"}
+{"task_id": "Mbpp/567", "solution": "def issort_list(lst):\n    return lst == sorted(lst)"}
+{"task_id": "Mbpp/573", "solution": "def unique_product(nums):\n    result = 1\n    for num in set(nums):\n        result *= num\n    return result"}
+{"task_id": "Mbpp/558", "solution": "def digit_distance_nums(n1, n2):\n    return sum(map(int, str(abs(n1 - n2))))"}
+{"task_id": "Mbpp/572", "solution": "from collections import Counter\n\n\ndef two_unique_nums(nums):\n    counts = Counter(nums)\n    return [x for x in nums if counts[x] == 1]"}
+{"task_id": "Mbpp/568", "solution": "def empty_list(n):\n    return [{} for _ in range(n)]"}
+{"task_id": "Mbpp/577", "solution": "def last_Digit_Factorial(n):\n    if n == 0 or n == 1:\n        return 1\n    elif n == 2:\n        return 2\n    elif n == 3:\n        return 6\n    elif n == 4:\n        return 4\n    else:\n        return 0"}
+{"task_id": "Mbpp/578", "solution": "def interleave_lists(list1, list2, list3):\n    return [item for trip in zip(list1, list2, list3) for item in trip]"}
+{"task_id": "Mbpp/580", "solution": "def extract_even(test_tup):\n    res = []\n    for ele in test_tup:\n        if isinstance(ele, tuple):\n            res.append(extract_even(ele))\n        elif isinstance(ele, int) and ele % 2 == 0:\n            res.append(ele)\n    return tuple(res)"}
+{"task_id": "Mbpp/576", "solution": "def is_Sub_Array(A, B):\n    n = len(A)\n    m = len(B)\n    if m == 0:\n        return True\n    if n < m:\n        return False\n    for i in range(n - m + 1):\n        if A[i : i + m] == B:\n            return True\n    return False"}
+{"task_id": "Mbpp/583", "solution": "import math\n\n\ndef catalan_number(n):\n    return math.comb(2 * n, n) // (n + 1)"}
+{"task_id": "Mbpp/581", "solution": "def surface_Area(b, h):\n    return 2 * b * h + b * b"}
+{"task_id": "Mbpp/586", "solution": "def split_Arr(a, n):\n    return a[n:] + a[:n]"}
+{"task_id": "Mbpp/585", "solution": "import heapq\n\n\ndef expensive_items(items, n):\n    return heapq.nlargest(n, items, key=lambda s: s[\"price\"])"}
+{"task_id": "Mbpp/587", "solution": "def list_tuple(listx):\n    return tuple(listx)"}
+{"task_id": "Mbpp/588", "solution": "def big_diff(nums):\n    return max(nums) - min(nums)"}
+{"task_id": "Mbpp/591", "solution": "def swap_List(newList):\n    if len(newList) >= 2:\n        newList[0], newList[-1] = newList[-1], newList[0]\n    return newList"}
+{"task_id": "Mbpp/579", "solution": "def find_dissimilar(test_tup1, test_tup2):\n    return tuple(set(test_tup1) ^ set(test_tup2))"}
+{"task_id": "Mbpp/589", "solution": "import math\n\n\ndef perfect_squares(a, b):\n    start = math.isqrt(max(0, a))\n    if start * start < a:\n        start += 1\n    end = math.isqrt(max(0, b))\n    return [i * i for i in range(start, end + 1)]"}
+{"task_id": "Mbpp/592", "solution": "import math\n\n\ndef sum_Of_product(n):\n    return math.comb(2 * n, n - 1)"}
+{"task_id": "Mbpp/596", "solution": "import sys\n\n\ndef tuple_size(t):\n    return sys.getsizeof(t)"}
+{"task_id": "Mbpp/594", "solution": "def diff_even_odd(list1):\n    first_even = next(x for x in list1 if x % 2 == 0)\n    first_odd = next(x for x in list1 if x % 2 != 0)\n    return first_even - first_odd"}
+{"task_id": "Mbpp/598", "solution": "def armstrong_number(n):\n    if n < 0:\n        return False\n    s = str(n)\n    power = len(s)\n    return sum(int(digit) ** power for digit in s) == n"}
+{"task_id": "Mbpp/593", "solution": "import re\n\ndef removezero_ip(ip):\n    return re.sub(r'\\.[0]*', '.', ip)"}
+{"task_id": "Mbpp/600", "solution": "def is_Even(n):\n    return n % 2 == 0"}
+{"task_id": "Mbpp/599", "solution": "def sum_average(n):\n    total = n * (n + 1) // 2\n    avg = total / n\n    return (total, avg)"}
+{"task_id": "Mbpp/597", "solution": "def find_kth(arr1, arr2, k):\n    return sorted(list(arr1) + list(arr2))[k - 1]"}
+{"task_id": "Mbpp/604", "solution": "def reverse_words(s: str) -> str:\n    return \" \".join(s.split()[::-1])"}
+{"task_id": "Mbpp/602", "solution": "def first_repeated_char(str1):\n    seen = set()\n    for char in str1:\n        if char in seen:\n            return char\n        seen.add(char)\n    return None"}
+{"task_id": "Mbpp/605", "solution": "def prime_num(n):\n    if n <= 1:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True"}
+{"task_id": "Mbpp/590", "solution": "\"\"\"\nWrite a function to convert polar coordinates to rectangular coordinates.\nassert polar_rect(3,4)==((5.0, 0.9272952180016122), (-2+2.4492935982947064e-16j))\n\"\"\"\nAn analysis of the specification and assertion:\n- `cmath.polar(complex(3, 4))` evaluates to `(5.0, 0.9272952180016122)`.\n- `cmath.rect(2, cmath\n"}
+{"task_id": "Mbpp/606", "solution": "import math\n\n\ndef radian_degree(degree):\n    return math.radians(degree)"}
+{"task_id": "Mbpp/607", "solution": "import re\n\ndef find_literals(text, pattern):\n    match = re.search(pattern, text)\n    if match:\n        return (match.group(), match.start(), match.end())\n    return None"}
+{"task_id": "Mbpp/611", "solution": "def max_of_nth(matrix, n):\n    return max(row[n] for row in matrix)"}
+{"task_id": "Mbpp/608", "solution": "def bell_Number(n):\n    bell = [[0 for _ in range(n + 1)] for _ in range(n + 1)]\n    bell[0][0] = 1\n    for i in range(1, n + 1):\n        bell[i][0] = bell[i - 1][i - 1]\n        for j in range(1, i + 1):\n            bell[i][j] = bell[i - 1][j - 1] + bell[i][j - 1]\n    return bell[n][0]"}
+{"task_id": "Mbpp/603", "solution": "def get_ludic(n):\n    if n < 1:\n        return []\n    ludics = [1]\n    numbers = list(range(2, n + 1))\n    while numbers:\n        first = numbers[0]\n        ludics.append(first)\n        numbers = [x for i, x in enumerate(numbers[1:], 1) if i % first != 0]\n    return ludics"}
+{"task_id": "Mbpp/612", "solution": "def merge(lst):\n    return [[x[0] for x in lst], [x[1] for x in lst]]"}
+{"task_id": "Mbpp/614", "solution": "def cummulative_sum(test_list):\n    return sum(sum(tup) for tup in test_list)"}
+{"task_id": "Mbpp/610", "solution": "def remove_kth_element(list1, k):\n    return list1[: k - 1] + list1[k:]"}
+{"task_id": "Mbpp/616", "solution": "def tuple_modulo(test_tup1, test_tup2):\n    return tuple(a % b for a, b in zip(test_tup1, test_tup2))"}
+{"task_id": "Mbpp/618", "solution": "def div_list(list1, list2):\n    return [a / b for a, b in zip(list1, list2)]"}
+{"task_id": "Mbpp/619", "solution": "def move_num(test_str):\n    return \"\".join(c for c in test_str if not c.isdigit()) + \"\".join(\n        c for c in test_str if c.isdigit()\n    )"}
+{"task_id": "Mbpp/615", "solution": "def average_tuple(nums):\n    return [sum(x) / len(x) for x in zip(*nums)]"}
+{"task_id": "Mbpp/624", "solution": "def is_upper(string):\n    return string.upper()"}
+{"task_id": "Mbpp/623", "solution": "def nth_nums(nums, n):\n    return [x**n for x in nums]"}
+{"task_id": "Mbpp/622", "solution": "def get_median(list1, list2, n=None):\n    merged = sorted(list1 + list2)\n    mid = len(merged) // 2\n    return (merged[mid - 1] + merged[mid]) / 2"}
+{"task_id": "Mbpp/620", "solution": "def largest_subset(a):\n    if not a:\n        return 0\n    a.sort()\n    n = len(a)\n    dp = [1] * n\n    for i in range(n):\n        for j in range(i):\n            if a[j] != 0 and a[i] % a[j] == 0:\n                dp[i] = max(dp[i], dp[j] + 1)\n    return max(dp)"}
+{"task_id": "Mbpp/628", "solution": "def replace_spaces(string: str) -> str:\n    return string.replace(\" \", \"%20\")"}
+{"task_id": "Mbpp/629", "solution": "def Split(numbers):\n    return [num for num in numbers if num % 2 == 0]"}
+{"task_id": "Mbpp/626", "solution": "def triangle_area(r):\n    if r < 0:\n        return None\n    return r * r"}
+{"task_id": "Mbpp/630", "solution": "def get_coordinates(coord):\n    x, y = coord\n    return [[i, j] for i in range(x - 1, x + 2) for j in range(y - 1, y + 2)]"}
+{"task_id": "Mbpp/632", "solution": "def move_zero(lst):\n    return [x for x in lst if x != 0] + [x for x in lst if x == 0]"}
+{"task_id": "Mbpp/631", "solution": "def replace_spaces(text):\n    return text.translate(str.maketrans(' _', '_ '))"}
+{"task_id": "Mbpp/637", "solution": "def noprofit_noloss(actual_cost, sale_amount):\n    return actual_cost == sale_amount"}
+{"task_id": "Mbpp/635", "solution": "def heap_sort(arr):\n    def heapify(arr, n, i):\n        largest = i\n        left = 2 * i + 1\n        right = 2 * i + 2\n\n        if left < n and arr[left] > arr[largest]:\n            largest = left\n\n        if right < n and arr[right] > arr[largest]:\n            largest = right\n\n        if largest != i:\n            arr[i], arr[largest] = arr[largest], arr[i]\n            heapify(arr, n, largest)\n\n    n = len(arr)\n\n    for i in range(n // 2 - 1, -1, -1):\n        heapify(arr, n, i)\n\n    for i in range(n - 1, 0, -1):\n        arr[i], arr[0] = arr[0], arr[i]\n        heapify(arr, i, 0)\n\n    return arr"}
+{"task_id": "Mbpp/633", "solution": "def pair_xor_Sum(arr, n):\n    ans = 0\n    for i in range(32):\n        cnt_ones = 0\n        for x in arr:\n            if (x >> i) & 1:\n                cnt_ones += 1\n        cnt_zeros = n - cnt_ones\n        ans += cnt_ones * cnt_zeros * (1 << i)\n    return ans"}
+{"task_id": "Mbpp/639", "solution": "def sample_nam(names):\n    return sum(len(name) for name in names if name and name[0].isupper())"}
+{"task_id": "Mbpp/641", "solution": "def is_nonagonal(n):\n    return (n * (7 * n - 5)) // 2"}
+{"task_id": "Mbpp/638", "solution": "def wind_chill(v, t):\n    return round(13.12 + 0.6215 * t - 11.37 * (v**0.16) + 0.3965 * t * (v**0.16))"}
+{"task_id": "Mbpp/720", "solution": "def add_dict_to_tuple(test_tuple, test_dict):\n    return test_tuple + (test_dict,)"}
+{"task_id": "Mbpp/644", "solution": "def reverse_Array_Upto_K(input_list, k):\n    return input_list[:k][::-1] + input_list[k:]"}
+{"task_id": "Mbpp/643", "solution": "import re\n\n\ndef text_match_wordz_middle(text):\n    return bool(re.search(r\"\\Bz\\B\", text))"}
+{"task_id": "Mbpp/723", "solution": "def count_same_pair(nums1, nums2):\n    return sum(x == y for x, y in zip(nums1, nums2))"}
+{"task_id": "Mbpp/721", "solution": "def maxAverageOfPath(cost):\n    N = len(cost)\n    if N == 0:\n        return 0.0\n\n    dp = [[0] * N for _ in range(N)]\n    dp[0][0] = cost[0][0]\n\n    for j in range(1, N):\n        dp[0][j] = dp[0][j - 1] + cost[0][j]\n\n    for i in range(1, N):\n        dp[i][0] = dp[i - 1][0] + cost[i][0]\n\n    for i in range(1, N):\n        for j in range(1, N):\n            dp[i][j] = cost[i][j] + max(dp[i - 1][j], dp[i][j - 1])\n\n    return dp[N - 1][N - 1] / (2 * N - 1)"}
+{"task_id": "Mbpp/725", "solution": "import re\n\n\ndef extract_quotation(text):\n    return re.findall(r'\"([^\"]*)\"', text)"}
+{"task_id": "Mbpp/722", "solution": "def filter_data(students, min_height, min_weight):\n    return {\n        name: data\n        for name, data in students.items()\n        if data[0] >= min_height and data[1] >= min_weight\n    }"}
+{"task_id": "Mbpp/724", "solution": "def power_base_sum(base, power):\n    return sum(int(digit) for digit in str(base**power))"}
+{"task_id": "Mbpp/728", "solution": "def sum_list(lst1, lst2):\n    return [a + b for a, b in zip(lst1, lst2)]"}
+{"task_id": "Mbpp/726", "solution": "def multiply_elements(t):\n    return tuple(a * b for a, b in zip(t, t[1:]))"}
+{"task_id": "Mbpp/731", "solution": "import math\n\n\ndef lateralsurface_cone(r, h):\n    return math.pi * r * math.sqrt(r**2 + h**2)"}
+{"task_id": "Mbpp/730", "solution": "from itertools import groupby\n\n\ndef consecutive_duplicates(d_list):\n    return [key for key, _ in groupby(d_list)]"}
+{"task_id": "Mbpp/732", "solution": "import re\n\ndef replace_specialchar(text):\n    return re.sub(r'[ ,.]', ':', text)"}
+{"task_id": "Mbpp/733", "solution": "import bisect\n\ndef find_first_occurrence(A, x):\n    idx = bisect.bisect_left(A, x)\n    if idx < len(A) and A[idx] == x:\n        return idx\n    return -1"}
+{"task_id": "Mbpp/736", "solution": "import bisect\n\n\ndef left_insertion(a, x):\n    return bisect.bisect_left(a, x)"}
+{"task_id": "Mbpp/734", "solution": "def sum_Of_Subarray_Prod(arr):\n    total_sum = 0\n    n = len(arr)\n    for i in range(n):\n        prod = 1\n        for j in range(i, n):\n            prod *= arr[j]\n            total_sum += prod\n    return total_sum"}
+{"task_id": "Mbpp/735", "solution": "def toggle_middle_bits(n):\n    if n.bit_length() <= 2:\n        return n\n    mask = ((1 << (n.bit_length() - 1)) - 1) ^ 1\n    return n ^ mask"}
+{"task_id": "Mbpp/740", "solution": "def tuple_to_dict(test_tup):\n    return {test_tup[i]: test_tup[i + 1] for i in range(0, len(test_tup), 2)}"}
+{"task_id": "Mbpp/742", "solution": "import math\n\n\ndef area_tetrahedron(side):\n    return math.sqrt(3) * (side**2)"}
+{"task_id": "Mbpp/739", "solution": "import math\n\ndef find_Index(n):\n    return math.ceil((-1 + math.sqrt(1 + 8 * (10 ** (n - 1)))) / 2)"}
+{"task_id": "Mbpp/737", "solution": "import re\n\nregex = r\"^[aeiouAEIOU]\"\n\n\ndef check_str(string):\n    return bool(re.match(regex, string))"}
+{"task_id": "Mbpp/743", "solution": "def rotate_right(lst, m):\n    if not lst:\n        return lst\n    m = m % len(lst)\n    return lst[-m:] + lst[:-m] if m != 0 else lst[:]"}
+{"task_id": "Mbpp/744", "solution": "def check_none(test_tup):\n    return any(x is None for x in test_tup)"}
+{"task_id": "Mbpp/741", "solution": "def all_Characters_Same(s):\n    return len(set(s)) <= 1"}
+{"task_id": "Mbpp/745", "solution": "def divisible_by_digits(startnum, endnum):\n    res = []\n    for num in range(startnum, endnum + 1):\n        s = str(num)\n        if \"0\" not in s and all(num % int(d) == 0 for d in s):\n            res.append(num)\n    return res"}
+{"task_id": "Mbpp/751", "solution": "def check_min_heap(arr):\n    n = len(arr)\n    for i in range((n - 2) // 2 + 1):\n        left = 2 * i + 1\n        right = 2 * i + 2\n        if left < n and arr[i] > arr[left]:\n            return False\n        if right < n and arr[i] > arr[right]:\n            return False\n    return True"}
+{"task_id": "Mbpp/748", "solution": "import re\n\n\ndef capital_words_spaces(str1):\n    return re.sub(r\"(\\w)([A-Z])\", r\"\\1 \\2\", str1)"}
+{"task_id": "Mbpp/749", "solution": "def sort_numeric_strings(nums):\n    return sorted(int(x) for x in nums)"}
+{"task_id": "Mbpp/750", "solution": "def add_tuple(test_list, test_tup):\n    return test_list + list(test_tup)"}
+{"task_id": "Mbpp/753", "solution": "def min_k(test_list, k):\n    return sorted(test_list, key=lambda x: x[1])[:k]"}
+{"task_id": "Mbpp/752", "solution": "def jacobsthal_num(n):\n    return (2**n - (-1)**n) // 3"}
+{"task_id": "Mbpp/754", "solution": "def extract_index_list(l1, l2, l3):\n    return [x for x, y, z in zip(l1, l2, l3) if x == y == z]"}
+{"task_id": "Mbpp/755", "solution": "def second_smallest(numbers):\n    unique = sorted(set(numbers))\n    if len(unique) < 2:\n        return None\n    return unique[1]"}
+{"task_id": "Mbpp/757", "solution": "def count_reverse_pairs(lst):\n    count = 0\n    n = len(lst)\n    for i in range(n):\n        for j in range(i + 1, n):\n            if lst[i] == lst[j][::-1]:\n                count += 1\n    return count"}
+{"task_id": "Mbpp/758", "solution": "def unique_sublists(list_of_lists):\n    result = {}\n    for item in list_of_lists:\n        key = tuple(item)\n        result[key] = result.get(key, 0) + 1\n    return result"}
+{"task_id": "Mbpp/760", "solution": "def unique_Element(arr):\n    return len(set(arr)) == 1"}
+{"task_id": "Mbpp/763", "solution": "def find_min_diff(arr, n=None):\n    if n is None:\n        n = len(arr)\n    arr = sorted(arr[:n])\n    min_diff = float(\"inf\")\n    for i in range(n - 1):\n        diff = arr[i + 1] - arr[i]\n        if diff < min_diff:\n            min_diff = diff\n    return min_diff"}
+{"task_id": "Mbpp/762", "solution": "def check_monthnumber_number(monthnum):\n    return monthnum in (4, 6, 9, 11)"}
+{"task_id": "Mbpp/764", "solution": "def number_ctr(s):\n    return sum(c.isdigit() for c in s)"}
+{"task_id": "Mbpp/766", "solution": "def pair_wise(lst):\n    return list(zip(lst[:-1], lst[1:]))"}
+{"task_id": "Mbpp/767", "solution": "def get_pairs_count(arr, sum):\n    count = 0\n    freq = {}\n    for num in arr:\n        count += freq.get(sum - num, 0)\n        freq[num] = freq.get(num, 0) + 1\n    return count"}
+{"task_id": "Mbpp/759", "solution": "import re\n\n\ndef is_decimal(num):\n    dnumre = re.compile(r\"^[0-9]+(\\.[0-9]{1,2})?$\")\n    result = dnumre.search(str(num))\n    return bool(result)"}
+{"task_id": "Mbpp/771", "solution": "def check_expression(exp):\n    stack = []\n    mapping = {\")\": \"(\", \"}\": \"{\", \"]\": \"[\"}\n    open_brackets = set(mapping.values())\n\n    for char in exp:\n        if char in open_brackets:\n            stack.append(char)\n        elif char in mapping:\n            if not stack or stack[-1] != mapping[char]:\n                return False\n            stack.pop()\n\n    return len(stack) == 0"}
+{"task_id": "Mbpp/770", "solution": "def odd_num_sum(n):\n    return n * (2 * n - 1) * (2 * n + 1) * (12 * n**2 - 7) // 15"}
+{"task_id": "Mbpp/772", "solution": "def remove_length(test_str, k):\n    return ' '.join(word for word in test_str.split() if len(word) != k)"}
+{"task_id": "Mbpp/775", "solution": "def odd_position(nums):\n    return all(x % 2 != 0 for x in nums[1::2])"}
+{"task_id": "Mbpp/773", "solution": "import re\n\n\ndef occurance_substring(text, pattern):\n    match = re.search(pattern, text)\n    if match:\n        return (match.group(), match.start(), match.end())\n    return None"}
+{"task_id": "Mbpp/777", "solution": "def find_sum(lst):\n    return sum(set(lst))"}
+{"task_id": "Mbpp/769", "solution": "def Diff(li1, li2):\n    return list(set(li1) - set(li2)) + list(set(li2) - set(li1))"}
+{"task_id": "Mbpp/778", "solution": "from itertools import groupby\n\n\ndef pack_consecutive_duplicates(list1):\n    return [list(group) for _, group in groupby(list1)]"}
+{"task_id": "Mbpp/780", "solution": "from itertools import combinations\n\n\ndef find_combinations(test_list):\n    return [\n        tuple(x + y for x, y in zip(t1, t2))\n        for t1, t2 in combinations(test_list, 2)\n    ]"}
+{"task_id": "Mbpp/765", "solution": "import math\n\n\ndef is_polite(n):\n    return n + int(math.log2(n + int(math.log2(n)) + 1)) + 1"}
+{"task_id": "Mbpp/781", "solution": "import math\n\ndef count_divisors(n):\n    return math.isqrt(n) ** 2 != n"}
+{"task_id": "Mbpp/784", "solution": "def mul_even_odd(list1):\n    first_even = next(x for x in list1 if x % 2 == 0)\n    first_odd = next(x for x in list1 if x % 2 != 0)\n    return first_even * first_odd"}
+{"task_id": "Mbpp/785", "solution": "def tuple_str_int(test_str):\n    return tuple(map(int, test_str[1:-1].replace(\" \", \"\").split(\",\")))"}
+{"task_id": "Mbpp/786", "solution": "import bisect\n\ndef right_insertion(a, x):\n    return bisect.bisect_right(a, x)"}
+{"task_id": "Mbpp/782", "solution": "def odd_length_sum(arr):\n    total = 0\n    n = len(arr)\n    for i in range(n):\n        for j in range(i, n, 2):\n            total += sum(arr[i : j + 1])\n    return total"}
+{"task_id": "Mbpp/790", "solution": "def even_position(lst):\n    return all(x % 2 == 0 for x in lst[::2])"}
+{"task_id": "Mbpp/791", "solution": "def remove_nested(test_tup):\n    return tuple(x for x in test_tup if not isinstance(x, tuple))"}
+{"task_id": "Mbpp/788", "solution": "def new_tuple(test_list, test_str):\n    return (*test_list, test_str)"}
+{"task_id": "Mbpp/787", "solution": "import re\n\n\ndef text_match_three(text):\n    patterns = r\"ab{3}\"\n    if re.search(patterns, text):\n        return True\n    return False"}
+{"task_id": "Mbpp/796", "solution": "def return_sum(d):\n    return sum(d.values())"}
+{"task_id": "Mbpp/797", "solution": "def sum_in_range(l, r):\n    def sum_odd_up_to(n):\n        if n < 1:\n            return 0\n        k = (n + 1) // 2\n        return k * k\n\n    return sum_odd_up_to(r) - sum_odd_up_to(l - 1)"}
+{"task_id": "Mbpp/792", "solution": "def count_list(input_list):\n    return sum(isinstance(i, list) for i in input_list)"}
+{"task_id": "Mbpp/798", "solution": "def _sum(arr):\n    return sum(arr)"}
+{"task_id": "Mbpp/793", "solution": "def last(arr, x, n=None):\n    for i in range(len(arr) - 1, -1, -1):\n        if arr[i] == x:\n            return i\n    return -1"}
+{"task_id": "Mbpp/799", "solution": "def left_rotate(n, d):\n    d = d % 32\n    n = n & 0xFFFFFFFF\n    return ((n << d) | (n >> (32 - d))) & 0xFFFFFFFF"}
+{"task_id": "Mbpp/801", "solution": "def test_three_equal(x, y, z):\n    elements = set([x, y, z])\n    if len(elements) == 3:\n        return 0\n    else:\n        return 4 - len(elements)"}
+{"task_id": "Mbpp/800", "solution": "def remove_all_spaces(text: str) -> str:\n    return \"\".join(text.split())"}
+{"task_id": "Mbpp/805", "solution": "def max_sum_list(lists):\n    return max(lists, key=sum)"}
+{"task_id": "Mbpp/804", "solution": "def is_product_even(arr):\n    return any(x % 2 == 0 for x in arr)"}
+{"task_id": "Mbpp/794", "solution": "import re\n\n\ndef text_starta_endb(text):\n    return bool(re.search(r\"^a.*b$\", text))"}
+{"task_id": "Mbpp/803", "solution": "import math\n\ndef is_perfect_square(n):\n    if n < 0:\n        return False\n    root = math.isqrt(n)\n    return root * root == n"}
+{"task_id": "Mbpp/806", "solution": "def max_run_uppercase(s: str) -> int:\n    max_run = 0\n    current_run = 0\n    for char in s:\n        if char.isupper():\n            current_run += 1\n            if current_run > max_run:\n                max_run = current_run\n        else:\n            current_run = 0\n    return max_run"}
+{"task_id": "Mbpp/808", "solution": "def check_K(test_tup, k):\n    return k in test_tup"}
+{"task_id": "Mbpp/807", "solution": "def first_odd(numbers):\n    for num in numbers:\n        if num % 2 != 0:\n            return num\n    return None"}
+{"task_id": "Mbpp/809", "solution": "def check_smaller(first_tuple, second_tuple):\n    return all(b < a for a, b in zip(first_tuple, second_tuple))"}

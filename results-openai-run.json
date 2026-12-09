@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-12-05T14:23:15.156Z",
+  "endpoint": "http://127.0.0.1:11434/v1",
+  "model": "ministral-3:3b",
+  "totalTasks": 3,
+  "passAt1Count": 3,
+  "closedLoopCount": 3,
+  "results": [
+    {
+      "taskId": "HE-PUB-01",
+      "passAt1": true,
+      "closedLoopPassed": true,
+      "attempts": 1,
+      "durationMs": 56072,
+      "sha256": "0a63c760ea702ba0",
+      "error": null
+    },
+    {
+      "taskId": "HE-PUB-02",
+      "passAt1": true,
+      "closedLoopPassed": true,
+      "attempts": 1,
+      "durationMs": 6581,
+      "sha256": "6785b92bf5ebff14",
+      "error": null
+    },
+    {
+      "taskId": "HE-PUB-03",
+      "passAt1": true,
+      "closedLoopPassed": true,
+      "attempts": 1,
+      "durationMs": 11947,
+      "sha256": "d326e1c1a130b39a",
+      "error": null
+    }
+  ]
+}

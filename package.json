@@ -1,0 +1,13 @@
+{
+  "name": "somalix-public-benchmarks",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Standalone reproducible benchmark kit for Somalix OpenAI-compatible inference endpoints",
+  "scripts": {
+    "benchmark:run": "node runner/eval_openai_harness.mjs --dataset datasets/humaneval_sample.jsonl --max-retries 2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

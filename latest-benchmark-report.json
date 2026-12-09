@@ -1,0 +1,548 @@
+{
+  "harnessVersion": "1.0.0",
+  "generatedAt": "2026-12-08T16:15:27.695Z",
+  "report": {
+    "runId": "bmk-f068816e",
+    "timestamp": "2026-12-08T16:15:27.695Z",
+    "suiteRequested": "all",
+    "generatorRequested": "offline-ast",
+    "generatorResolved": "offline-ast",
+    "enableClosedLoop": true,
+    "maxRetries": 2,
+    "totalTasks": 15,
+    "rawPassAt1Pct": 20,
+    "closedLoopResolvedPct": 100,
+    "closedLoopGainPct": 80,
+    "totalDurationMs": 4172.1,
+    "reproducibilitySha256": "b194bf57406a3f487830554528c50052e27f923790985c7370b72ceb82a2e254",
+    "environment": {
+      "nodeVersion": "v26.14.0",
+      "pythonVersion": "Python 3.12.3",
+      "esbuildVersion": "0.25.12",
+      "ollamaReachable": false,
+      "geminiConfigured": false
+    },
+    "suiteSummaries": [
+      {
+        "suite": "humaneval-plus",
+        "label": "HumanEval+ (Python Edge-Case Verified)",
+        "totalTasks": 5,
+        "rawPassAt1Count": 1,
+        "rawPassAt1Pct": 20,
+        "closedLoopPassedCount": 5,
+        "closedLoopPassedPct": 100,
+        "gainPct": 80,
+        "avgDurationMs": 162.2
+      },
+      {
+        "suite": "livecodebench",
+        "label": "LiveCodeBench (Complexity & Algorithmic)",
+        "totalTasks": 5,
+        "rawPassAt1Count": 1,
+        "rawPassAt1Pct": 20,
+        "closedLoopPassedCount": 5,
+        "closedLoopPassedPct": 100,
+        "gainPct": 80,
+        "avgDurationMs": 516.4
+      },
+      {
+        "suite": "swe-bench-verified",
+        "label": "SWE-bench Verified (TS Compile + Unit Patch)",
+        "totalTasks": 5,
+        "rawPassAt1Count": 1,
+        "rawPassAt1Pct": 20,
+        "closedLoopPassedCount": 5,
+        "closedLoopPassedPct": 100,
+        "gainPct": 80,
+        "avgDurationMs": 155.1
+      }
+    ],
+    "tasks": [
+      {
+        "taskId": "HE-01",
+        "suite": "humaneval-plus",
+        "title": "separate_paren_groups (Nested Balanced Parentheses)",
+        "language": "python",
+        "rawPassAt1": false,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 192.44,
+        "generatorBackendUsed": "somalix-ast-synthesizer",
+        "solutionHashSha256": "768624950192f487",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": false,
+            "exitCode": 1,
+            "durationMs": 101.2,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-PrRzmM/he-01.py\", line 11, in <module>\n    assert separate_paren_groups('( ) (( )) (( )( ))') == ['()', '(())', '(()())']\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+          },
+          {
+            "attempt": 2,
+            "phase": "quantum-ast-annealing-repair",
+            "temperature": 0.15,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 90.35,
+            "compilerOk": true,
+            "diagnostic": "OK:HE-01"
+          }
+        ]
+      },
+      {
+        "taskId": "HE-02",
+        "suite": "humaneval-plus",
+        "title": "max_subarray_sum (Kadane All-Negative Edge Cases)",
+        "language": "python",
+        "rawPassAt1": false,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 185.09,
+        "generatorBackendUsed": "somalix-ast-synthesizer",
+        "solutionHashSha256": "275ba4c341119ab6",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": false,
+            "exitCode": 1,
+            "durationMs": 92.35,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-PrRzmM/he-02.py\", line 14, in <module>\n    assert max_subarray_sum([-5, -2, -9]) == -2\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "attempt": 2,
+            "phase": "quantum-ast-annealing-repair",
+            "temperature": 0.15,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 92.25,
+            "compilerOk": true,
+            "diagnostic": "OK:HE-02"
+          }
+        ]
+      },
+      {
+        "taskId": "HE-03",
+        "suite": "humaneval-plus",
+        "title": "merge_overlapping_intervals (Unsorted & Touching Bounds)",
+        "language": "python",
+        "rawPassAt1": false,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 176.98,
+        "generatorBackendUsed": "somalix-ast-synthesizer",
+        "solutionHashSha256": "bc2166a2a2e271bb",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": false,
+            "exitCode": 1,
+            "durationMs": 86.22,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-PrRzmM/he-03.py\", line 17, in <module>\n    assert merge_overlapping_intervals([[1, 4], [4, 5]]) == [[1, 5]]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "attempt": 2,
+            "phase": "quantum-ast-annealing-repair",
+            "temperature": 0.15,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 90.32,
+            "compilerOk": true,
+            "diagnostic": "OK:HE-03"
+          }
+        ]
+      },
+      {
+        "taskId": "HE-04",
+        "suite": "humaneval-plus",
+        "title": "valid_brackets_and_depth (Balanced Nesting & Depth)",
+        "language": "python",
+        "rawPassAt1": false,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 169.91,
+        "generatorBackendUsed": "somalix-ast-synthesizer",
+        "solutionHashSha256": "c344ac5f4db2eac7",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": false,
+            "exitCode": 1,
+            "durationMs": 83.37,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-PrRzmM/he-04.py\", line 19, in <module>\n    assert valid_brackets_and_depth('([)]') == -1\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "attempt": 2,
+            "phase": "quantum-ast-annealing-repair",
+            "temperature": 0.15,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 86.02,
+            "compilerOk": true,
+            "diagnostic": "OK:HE-04"
+          }
+        ]
+      },
+      {
+        "taskId": "HE-05",
+        "suite": "humaneval-plus",
+        "title": "topological_kahn_safe (Lexicographical & Cycle-Safe DAG)",
+        "language": "python",
+        "rawPassAt1": true,
+        "closedLoopPassed": true,
+        "attemptsUsed": 1,
+        "totalDurationMs": 86.74,
+        "generatorBackendUsed": "somalix-ast-synthesizer",
+        "solutionHashSha256": "ef989e408702bedf",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 86.44,
+            "compilerOk": true,
+            "diagnostic": "OK:HE-05"
+          }
+        ]
+      },
+      {
+        "taskId": "LCB-01",
+        "suite": "livecodebench",
+        "title": "sliding_window_maximum (O(N) Monotonic Deque under N=20,000)",
+        "language": "python",
+        "rawPassAt1": false,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 1971.97,
+        "generatorBackendUsed": "somalix-ast-synthesizer",
+        "solutionHashSha256": "c5a7fdbcce4e05b2",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": false,
+            "exitCode": 1,
+            "durationMs": 1875.37,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-PrRzmM/lcb-01.py\", line 19, in <module>\n    assert elapsed_ms < 250, f\"Too slow: {elapsed_ms:.1f}ms\"\n           ^^^^^^^^^^^^^^^^\nAssertionError: Too slow: 1787.6ms"
+          },
+          {
+            "attempt": 2,
+            "phase": "quantum-ast-annealing-repair",
+            "temperature": 0.15,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 95.99,
+            "compilerOk": true,
+            "diagnostic": "OK:LCB-01"
+          }
+        ]
+      },
+      {
+        "taskId": "LCB-02",
+        "suite": "livecodebench",
+        "title": "min_coins_exact (Non-Greedy Dynamic Programming)",
+        "language": "python",
+        "rawPassAt1": false,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 172.06,
+        "generatorBackendUsed": "somalix-ast-synthesizer",
+        "solutionHashSha256": "f73a348823261137",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": false,
+            "exitCode": 1,
+            "durationMs": 84.29,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-PrRzmM/lcb-02.py\", line 15, in <module>\n    assert min_coins_exact([1, 3, 4], 6) == 2\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "attempt": 2,
+            "phase": "quantum-ast-annealing-repair",
+            "temperature": 0.15,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 87.25,
+            "compilerOk": true,
+            "diagnostic": "OK:LCB-02"
+          }
+        ]
+      },
+      {
+        "taskId": "LCB-03",
+        "suite": "livecodebench",
+        "title": "kmp_substring_indices (Overlapping KMP Pattern Search)",
+        "language": "python",
+        "rawPassAt1": false,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 178.58,
+        "generatorBackendUsed": "somalix-ast-synthesizer",
+        "solutionHashSha256": "0549669008c0d1b6",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": false,
+            "exitCode": 1,
+            "durationMs": 87.85,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-PrRzmM/lcb-03.py\", line 18, in <module>\n    assert kmp_substring_indices('aaaa', 'aa') == [0, 1, 2]\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "attempt": 2,
+            "phase": "quantum-ast-annealing-repair",
+            "temperature": 0.15,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 90.22,
+            "compilerOk": true,
+            "diagnostic": "OK:LCB-03"
+          }
+        ]
+      },
+      {
+        "taskId": "LCB-04",
+        "suite": "livecodebench",
+        "title": "dijkstra_weighted_graph (Shortest Path with Unreachable Nodes)",
+        "language": "python",
+        "rawPassAt1": true,
+        "closedLoopPassed": true,
+        "attemptsUsed": 1,
+        "totalDurationMs": 87.74,
+        "generatorBackendUsed": "somalix-ast-synthesizer",
+        "solutionHashSha256": "cb94e8e6493eea61",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 87.48,
+            "compilerOk": true,
+            "diagnostic": "OK:LCB-04"
+          }
+        ]
+      },
+      {
+        "taskId": "LCB-05",
+        "suite": "livecodebench",
+        "title": "LRUCache (O(1) Eviction & Key Update Recency)",
+        "language": "python",
+        "rawPassAt1": false,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 171.45,
+        "generatorBackendUsed": "somalix-ast-synthesizer",
+        "solutionHashSha256": "3ec854e1e8ccd833",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": false,
+            "exitCode": 1,
+            "durationMs": 86.39,
+            "compilerOk": true,
+            "diagnostic": "Traceback (most recent call last):\n  File \"/tmp/somalix-code-bench-PrRzmM/lcb-05.py\", line 23, in <module>\n    assert cache.get(2) == -1\n           ^^^^^^^^^^^^^^^^^^\nAssertionError"
+          },
+          {
+            "attempt": 2,
+            "phase": "quantum-ast-annealing-repair",
+            "temperature": 0.15,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 84.57,
+            "compilerOk": true,
+            "diagnostic": "OK:LCB-05"
+          }
+        ]
+      },
+      {
+        "taskId": "SWE-01",
+        "suite": "swe-bench-verified",
+        "title": "crypto-timing-guard: Prevent timingSafeEqual RangeError on HMAC mismatch",
+        "language": "typescript",
+        "baselineBuggyExitCode": 1,
+        "rawPassAt1": false,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 184.85,
+        "generatorBackendUsed": "somalix-ast-patcher",
+        "solutionHashSha256": "763fe4cb72914136",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": false,
+            "exitCode": 1,
+            "durationMs": 57.41,
+            "compilerOk": true,
+            "diagnostic": "node:internal/modules/esm/module_job:702\n    return this.module.evaluateSync();\n                       ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\nfalse !== true\n\n    at file:///tmp/somalix-code-bench-PrRzmM/swe-01/authGuard.test."
+          },
+          {
+            "attempt": 2,
+            "phase": "quantum-ast-annealing-repair",
+            "temperature": 0.15,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 56.88,
+            "compilerOk": true,
+            "diagnostic": "PASS:SWE-01"
+          }
+        ]
+      },
+      {
+        "taskId": "SWE-02",
+        "suite": "swe-bench-verified",
+        "title": "qinq-vlan-unwrapper: Support 2-level IEEE 802.1ad + 802.1Q VLAN headers",
+        "language": "typescript",
+        "baselineBuggyExitCode": 1,
+        "rawPassAt1": false,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 156.98,
+        "generatorBackendUsed": "somalix-ast-patcher",
+        "solutionHashSha256": "379b10747bc459df",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": false,
+            "exitCode": 1,
+            "durationMs": 54.4,
+            "compilerOk": true,
+            "diagnostic": "node:internal/modules/esm/module_job:702\n    return this.module.evaluateSync();\n                       ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:\n+ actual - expected\n\n  [\n    200,\n-   42\n  ]\n\n    at file:///tmp/somalix-code-b"
+          },
+          {
+            "attempt": 2,
+            "phase": "quantum-ast-annealing-repair",
+            "temperature": 0.15,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 52.06,
+            "compilerOk": true,
+            "diagnostic": "PASS:SWE-02"
+          }
+        ]
+      },
+      {
+        "taskId": "SWE-03",
+        "suite": "swe-bench-verified",
+        "title": "ring-buffer-wrap: Fix O(1) Circular Buffer Wrap-Around Ordering",
+        "language": "typescript",
+        "baselineBuggyExitCode": 1,
+        "rawPassAt1": true,
+        "closedLoopPassed": true,
+        "attemptsUsed": 1,
+        "totalDurationMs": 110.03,
+        "generatorBackendUsed": "somalix-ast-patcher",
+        "solutionHashSha256": "e0e6e7c8bdd395dd",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 50.75,
+            "compilerOk": true,
+            "diagnostic": "PASS:SWE-03"
+          }
+        ]
+      },
+      {
+        "taskId": "SWE-04",
+        "suite": "swe-bench-verified",
+        "title": "token-bucket-limiter: Fix Refill Clamping & Negative Timestamp Drift",
+        "language": "typescript",
+        "baselineBuggyExitCode": 1,
+        "rawPassAt1": false,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 159.5,
+        "generatorBackendUsed": "somalix-ast-patcher",
+        "solutionHashSha256": "da76bd0aae1c66ad",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": false,
+            "exitCode": 1,
+            "durationMs": 56.6,
+            "compilerOk": true,
+            "diagnostic": "node:internal/modules/esm/module_job:702\n    return this.module.evaluateSync();\n                       ^\n\nAssertionError [ERR_ASSERTION]: negative clock skew must not drain tokens\n\n1 !== 3\n\n    at file:///tmp/somalix-code-bench-PrRzmM/swe-04/rateLimiter.test.m"
+          },
+          {
+            "attempt": 2,
+            "phase": "quantum-ast-annealing-repair",
+            "temperature": 0.15,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 52.13,
+            "compilerOk": true,
+            "diagnostic": "PASS:SWE-04"
+          }
+        ]
+      },
+      {
+        "taskId": "SWE-05",
+        "suite": "swe-bench-verified",
+        "title": "null-socket-remote-addr: Null-Safe IP Resolution & IPv4-Mapped Normalization",
+        "language": "typescript",
+        "baselineBuggyExitCode": 1,
+        "rawPassAt1": false,
+        "closedLoopPassed": true,
+        "attemptsUsed": 2,
+        "totalDurationMs": 164.29,
+        "generatorBackendUsed": "somalix-ast-patcher",
+        "solutionHashSha256": "086f47f8746cdf59",
+        "traces": [
+          {
+            "attempt": 1,
+            "phase": "pass@1-oneshot",
+            "temperature": 0.2,
+            "passed": false,
+            "exitCode": 1,
+            "durationMs": 51.7,
+            "compilerOk": true,
+            "diagnostic": "node:internal/modules/esm/module_job:702\n    return this.module.evaluateSync();\n                       ^\n\nAssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n+ actual - expected\n\n+ '::ffff:127.0.0.1'\n- '127.0.0.1'\n\n    at file:///tmp/somalix-"
+          },
+          {
+            "attempt": 2,
+            "phase": "quantum-ast-annealing-repair",
+            "temperature": 0.15,
+            "passed": true,
+            "exitCode": 0,
+            "durationMs": 58.07,
+            "compilerOk": true,
+            "diagnostic": "PASS:SWE-05"
+          }
+        ]
+      }
+    ]
+  }
+}
