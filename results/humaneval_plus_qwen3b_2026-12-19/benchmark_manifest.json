@@ -1,0 +1,17 @@
+{
+  "generated_at": "2026-12-19T09:33:11.725347+00:00",
+  "model_id": "Qwen/Qwen2.5-Coder-3B-Instruct",
+  "dataset": "HumanEval+ (164 tasks)",
+  "public_pass_base": 127,
+  "public_repaired": 4,
+  "files": {
+    "baseline_raw.jsonl": {
+      "count": 164,
+      "sha256": "115cebd37bd0f6095b93a4d83330ac9a3a32bf78399780ff3a0e0957fb991e08"
+    },
+    "somalix_scaffold_samples.jsonl": {
+      "count": 164,
+      "sha256": "9168b9aa485802cfa97fd9d9ee49a7ac10acbb31e86b8dae93f5982f138cebbd"
+    }
+  }
+}
