@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-19T12:12:01.326150+00:00",
+  "version": "v3-conservative",
+  "platform": "Kaggle GPU T4 x2",
+  "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "precision": "float16",
+  "dataset": "HumanEval+ (164 tasks)",
+  "track": "Conservative Repair-Only (zero hidden-test leakage, zero OK_DIRECT overwrite)",
+  "kept_ok_direct": 150,
+  "repaired_count": 9,
+  "repaired_tasks": [
+    "HumanEval/10 (attempt 1, fix_targeted)",
+    "HumanEval/32 (attempt 1, fix_targeted)",
+    "HumanEval/81 (attempt 1, fix_targeted)",
+    "HumanEval/93 (attempt 1, fix_targeted)",
+    "HumanEval/123 (attempt 1, fix_targeted)",
+    "HumanEval/124 (attempt 1, fix_targeted)",
+    "HumanEval/130 (attempt 1, fix_targeted)",
+    "HumanEval/141 (attempt 1, fix_targeted)",
+    "HumanEval/159 (attempt 1, fix_targeted)"
+  ],
+  "still_failing_public": [
+    "HumanEval/26",
+    "HumanEval/47",
+    "HumanEval/54",
+    "HumanEval/64",
+    "HumanEval/65"
+  ],
+  "elapsed_seconds": 524.7,
+  "files": {
+    "v2_baseline_qwen7b.jsonl": {
+      "count": 164,
+      "sha256": "d1aa9adb5043fcfaa2e2f7521150e9e27dc9044bbe15e8ca4d945c5d144cb7e1"
+    },
+    "v3_somalix_conservative_qwen7b.jsonl": {
+      "count": 164,
+      "sha256": "2244f86f318b9c1301900e4d0c3ab688b18503ae802cd7acbda485978e405040"
+    }
+  }
+}
