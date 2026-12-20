@@ -1,0 +1,61 @@
+{
+  "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+  "quantization": "4-bit NF4 (double quant, fp16 compute)",
+  "dataset": "MBPP+ (EvalPlus)",
+  "tasks": 378,
+  "baseline": {
+    "base_pass": 325,
+    "base_rate": 0.8598,
+    "plus_pass": 282,
+    "plus_rate": 0.746
+  },
+  "somalix_v3": {
+    "base_pass": 337,
+    "base_rate": 0.8915,
+    "plus_pass": 292,
+    "plus_rate": 0.7725
+  },
+  "delta_pts": {
+    "base": 3.17,
+    "plus": 2.65
+  },
+  "gained_base": [
+    "Mbpp/97",
+    "Mbpp/259",
+    "Mbpp/286",
+    "Mbpp/308",
+    "Mbpp/409",
+    "Mbpp/607",
+    "Mbpp/644",
+    "Mbpp/721",
+    "Mbpp/722",
+    "Mbpp/735",
+    "Mbpp/737",
+    "Mbpp/751"
+  ],
+  "regressed_base": [],
+  "gained_plus": [
+    "Mbpp/97",
+    "Mbpp/259",
+    "Mbpp/286",
+    "Mbpp/409",
+    "Mbpp/607",
+    "Mbpp/644",
+    "Mbpp/721",
+    "Mbpp/722",
+    "Mbpp/737",
+    "Mbpp/751"
+  ],
+  "regressed_plus": [],
+  "repair_stats": {
+    "kept_intact": 335,
+    "attempted": 43,
+    "accepted": 12,
+    "kept_baseline_after_fail": 31
+  },
+  "sha256": {
+    "mbpp_v3_baseline_qwen14b_4bit.jsonl": "78c1131de705aa95cfba4ffcf1bf17d28adb5b4f8fa13fe14cdf98777e57c22c",
+    "mbpp_v3_somalix_conservative_qwen14b_4bit.jsonl": "648b81be2b6718713d0501ed6e3f62623c3c18f9e788f2309a0a64ae69b7510b",
+    "mbpp_v3_repair_log.jsonl": "7706ccea2787828154c102455588b7180b2b409973cd446019c4ec113d1df3f0"
+  }
+}
