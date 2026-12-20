@@ -1,0 +1,28 @@
+{
+  "dataset": "princeton-nlp/SWE-bench_Verified (fixed subset)",
+  "tasks": 42,
+  "baseline_report": "qwen__qwen-2.5-coder-32b-instruct-baseline.v3_base_42.json",
+  "somalix_report": "qwen__qwen-2.5-coder-32b-instruct-somalix-v3.v3_som_42.json",
+  "baseline_resolved": 4,
+  "somalix_v3_resolved": 5,
+  "baseline_rate": 0.0952,
+  "somalix_v3_rate": 0.119,
+  "delta_resolved": 1,
+  "delta_pts": 2.38,
+  "gained": [
+    "pallets__flask-5014"
+  ],
+  "regressed": [],
+  "repair_stats": {
+    "kept_baseline_after_fail": 31,
+    "accepted_repair": 7,
+    "kept_intact": 4
+  },
+  "sha256": {
+    "results_v3/predictions_baseline.jsonl": "8f7d737272a06dd122b229f11d375bb77b110187a86a34c716da11b643c02fed",
+    "results_v3/predictions_somalix_v3.jsonl": "2eced7d948205628f322f32f82c28d97035b4b6ca093c29ddd77aaf4322ef64b",
+    "results_v3/repair_log.jsonl": "6b4d42b11576e03032906d85263185bda3106fe689e7cd02cbe5105f1e0a6f5a",
+    "qwen__qwen-2.5-coder-32b-instruct-baseline.v3_base_42.json": "b2f04589d311142bab112d9df3078bec46a70504ec65aa6fac59ffade32e23db",
+    "qwen__qwen-2.5-coder-32b-instruct-somalix-v3.v3_som_42.json": "e86d928ef45efb87b0f9a70773a1c922c582c81771a778c6db6dabd91ca55a76"
+  }
+}
