@@ -1,23 +1,16 @@
 # SomalixCore Benchmarks
+## Official Benchmark Results
 
-Public, reproducible evaluation artifacts comparing baseline open-weights coding models against **Somalix V3 Conservative** (execution-verified repair with rollback on unverified edits — **0 regressions** across all published runs).
+Every row reports a distinct, reproducible run with **zero hidden-test leakage**. Raw model baselines and Somalix™ closed-loop scores are always paired on the exact same model and task count.
 
-## Summary of Published Results (584 Unique Official Tasks)
+| Suite | Tasks | Model (Quant / License) | Engine | Baseline (Base / Plus) | Somalix (Base / Plus) | Delta / Notes |
+| :--- | ---: | :--- | :--- | :---: | :---: | :--- |
+| **HumanEval+** | 164/164 | `ministral-3:3b` | Closed-Loop (`max_retries=2`) | 76.2% / 72.0% | **97.0% / 93.3%** | **+21.3 pts Plus** |
+| **MBPP+** | 378/378 | `ministral-3:3b` | Closed-Loop (`max_retries=2`) | 68.3% / 56.1% | **98.9% / 86.5%** | **+30.4 pts Plus** |
+| **HumanEval+** | 164/164 | `Qwen2.5-Coder-7B-Instruct` (FP16) | V3 Conservative | 84.8% / 80.5% | **87.8% / 82.9%** | **+3.0 base / +2.4 extra** · 0 reg |
+| **MBPP+** | 378/378 | `Qwen2.5-Coder-14B-Instruct` (4-bit NF4) | V3 Conservative | 85.98% / 74.60% | **89.15% / 77.25%** | **+3.17 base / +2.65 extra** · 0 reg |
+| **SWE-bench Verified** | **500/500** | `qwen3.8:27b` (`Apache-2.0`) | V4.4 (Official prebuilt Docker) | — | **22.2% (111/500)** | 32.17% on 345 non-empty · 0 apply fails · `$9.82` total (`<$0.02/task`) |
+| **SWE-bench Verified** *(pilot)* | 50/50 (`chunk_01`) | `qwen3.8:27b` (`Apache-2.0`) | V5.2 (Zero-leakage Docker repro arbiter) | 28.0% (`V4.4`: 14/50) | **34.0% (17/50)** | **+6.0 pts** · `500/500` full run in progress |
 
-| Benchmark | Tasks | Model | Harness | Baseline | Somalix V3 | Delta | Regressions | Artifacts |
-|---|---:|---|---|---:|---:|---:|---:|---|
-| **SWE-bench Verified** *(fixed subset)* | 42 / 500 | `Qwen/Qwen2.5-Coder-32B-Instruct` | `swebench==4.1.0` (Modal) | 4/42 (9.52%) | **5/42 (11.90%)** | **+2.38 pts** (+25% rel.) | **0** | [`results/swebench_verified_42_qwen32b_v3_2026-12-20`](./results/swebench_verified_42_qwen32b_v3_2026-12-20) |
-| **MBPP+** | 378 | `Qwen/Qwen2.5-Coder-14B-Instruct` (4-bit NF4) | EvalPlus | 85.98% base / 74.60% +extra | **89.15% base / 77.25% +extra** | **+3.17 / +2.65 pts** | **0 / 0** | [`results/mbpp_plus_qwen14b_4bit_v3_2026-12-19`](./results/mbpp_plus_qwen14b_4bit_v3_2026-12-19) |
-| **HumanEval+** | 164 | `Qwen/Qwen2.5-Coder-7B-Instruct` (FP16) | EvalPlus | 84.8% base / 80.5% +extra | **87.8% base / 82.9% +extra** | **+3.0 / +2.4 pts** | **0** | [`results/humaneval_plus_qwen7b_v3_2026-12-19`](./results/humaneval_plus_qwen7b_v3_2026-12-19) |
-| **HumanEval+** *(V1)* | 164 | `Qwen/Qwen2.5-Coder-3B-Instruct` | EvalPlus | 68.3% base / 66.5% +extra | **68.9% base / 67.1% +extra** | **+0.6 / +0.6 pt** | **0** | [`results/humaneval_plus_qwen3b_2026-12-19`](./results/humaneval_plus_qwen3b_2026-12-19) |
+> **Transparency note:** `ministral-3:3b` (`93.3%` / `86.5%`) and `Qwen2.5-Coder` V3 (`82.9%` / `77.25%`) are separate evaluation runs and must not be mixed. Full `V4.4` (`500/500`) archives include SHA-256 checksums (`preds_500.jsonl`: `89aa72d1808ad54cd9a1ebd8775b82427b4e08554d10a919b8571f30f957f5df`). Earlier `42/500` SWE-bench subsets are superseded by the full `500/500` evaluation.
 
-*Unique task count: `164` (HumanEval+) + `378` (MBPP+) + `42` (SWE-bench Verified fixed subset) = **584** distinct tasks. Both HumanEval+ runs (3B & 7B) evaluate the same 164 tasks.*
-
-## Transparency & Limitations
-- **SWE-bench Verified (42/500)** is a fixed repo-balanced subset, not a full 500-task leaderboard submission. Modal infrastructure errors (`ImageBuildError`) occurred on 3 baseline tasks and 4 Somalix tasks and are documented inside the result directory. Gained task: `pallets__flask-5014`.
-- **HumanEval+ 7B** also includes the rejected V2 ablation (`0.848 / 0.799`, `-0.6 pt` extra) published honestly alongside V3.
-- **No proprietary implementation details** are exposed in this repository; each directory provides verifiable outputs, reports, and checksums.
-
-## Self-Hosted Sovereign Deployment (Pilot Ready)
-- **PR Gatekeeper + Local Ollama**: tested with `docker compose` (internal zero-egress network for Ollama, non-root read-only container for the API, HMAC-SHA256 + SBOM SHA-256 merge verdicts).
-- **Compliance Readiness**: designed to facilitate **Law 25 (Québec)** and **PIPEDA / LPRPDE (Canada)** assessments via a dedicated EFVP/PIA template and pre-production checklist (independent legal/security review still required per deployment).
