@@ -37,6 +37,7 @@
 |---|---:|---|---:|---:|---|
 | **SWE-bench Verified** | 500/500 | **Somalix V4.4** (Official prebuilt Docker Hub) | 345 | **22.20% (111/500)** | 32.17% non-empty · 0 apply fails · $9.82 Modal |
 | **SWE-bench Verified** | **500/500** | **Somalix V5.2** (Zero-leakage Docker repro arbiter) | **454** | **29.40% (147/500)** | **32.38%** non-empty · **+7.20 pts (+36)** vs V4.4 · **+2.60 pts** vs Cohere Command A (111B · 26.8%) |
+| **SWE-bench Verified** | **500/500** | **Somalix V5.3** (In-Docker closed-loop + AST/SymPy/Z3 guard) | **458** | **30.00% (150/500)** | **32.75%** non-empty · **+7.80 pts (+39 · +35.1% rel.)** vs V4.4 · **+3.20 pts** vs Cohere Command A (111B) · SHA-256 `preds_v53.jsonl` `5d904824...e2ce` |
 
 ## Zero-Token-Waste & Sovereignty Metrics (4-Pillar Efficiency)
 
