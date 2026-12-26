@@ -1,0 +1,9 @@
+{
+  "instance_id": "pylint-dev__pylint-7080",
+  "image": "swebench/sweb.eval.x86_64.pylint-dev_1776_pylint-7080:latest",
+  "status": "completed",
+  "patch_applied": true,
+  "resolved": false,
+  "exit_code": 0,
+  "elapsed_s": 71.7
+}

@@ -1,0 +1,9 @@
+{
+  "instance_id": "sympy__sympy-17630",
+  "image": "swebench/sweb.eval.x86_64.sympy_1776_sympy-17630:latest",
+  "status": "completed",
+  "patch_applied": true,
+  "resolved": false,
+  "exit_code": 0,
+  "elapsed_s": 12.4
+}

@@ -1,0 +1,9 @@
+{
+  "instance_id": "psf__requests-2317",
+  "image": "swebench/sweb.eval.x86_64.psf_1776_requests-2317:latest",
+  "status": "error",
+  "patch_applied": false,
+  "resolved": false,
+  "error": "TimeoutExpired: Command '['docker', 'run', '--rm', '--memory=4g', '-i', 'swebench/sweb.eval.x86_64.psf_1776_requests-2317:latest', 'bash', '-s']' timed out after 300 seconds",
+  "elapsed_s": 354.8
+}

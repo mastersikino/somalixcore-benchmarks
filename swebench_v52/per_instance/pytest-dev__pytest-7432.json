@@ -1,0 +1,9 @@
+{
+  "instance_id": "pytest-dev__pytest-7432",
+  "image": "swebench/sweb.eval.x86_64.pytest-dev_1776_pytest-7432:latest",
+  "status": "completed",
+  "patch_applied": true,
+  "resolved": false,
+  "exit_code": 0,
+  "elapsed_s": 77.8
+}

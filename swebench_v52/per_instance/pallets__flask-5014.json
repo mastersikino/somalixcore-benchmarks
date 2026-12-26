@@ -1,0 +1,10 @@
+{
+  "instance_id": "pallets__flask-5014",
+  "image": "swebench/sweb.eval.x86_64.pallets_1776_flask-5014:latest",
+  "status": "completed",
+  "patch_applied": true,
+  "resolved": true,
+  "patch_successfully_applied": true,
+  "exit_code": 0,
+  "elapsed_s": 4.0
+}

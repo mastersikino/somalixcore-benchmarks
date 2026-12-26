@@ -1,0 +1,9 @@
+{
+  "instance_id": "scikit-learn__scikit-learn-14710",
+  "image": "swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-14710:latest",
+  "status": "error",
+  "patch_applied": false,
+  "resolved": false,
+  "error": "TimeoutExpired: Command '['docker', 'run', '--rm', '--memory=4g', '-i', 'swebench/sweb.eval.x86_64.scikit-learn_1776_scikit-learn-14710:latest', 'bash', '-s']' timed out after 300 seconds",
+  "elapsed_s": 312.0
+}

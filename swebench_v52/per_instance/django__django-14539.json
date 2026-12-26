@@ -1,0 +1,9 @@
+{
+  "instance_id": "django__django-14539",
+  "image": "swebench/sweb.eval.x86_64.django_1776_django-14539:latest",
+  "status": "error",
+  "patch_applied": false,
+  "resolved": false,
+  "error": "TimeoutExpired: Command '['docker', 'run', '--rm', '--memory=4g', '-i', 'swebench/sweb.eval.x86_64.django_1776_django-14539:latest', 'bash', '-s']' timed out after 300 seconds",
+  "elapsed_s": 353.6
+}

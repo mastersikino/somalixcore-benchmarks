@@ -1,0 +1,9 @@
+{
+  "instance_id": "sphinx-doc__sphinx-8548",
+  "image": "swebench/sweb.eval.x86_64.sphinx-doc_1776_sphinx-8548:latest",
+  "status": "completed",
+  "patch_applied": true,
+  "resolved": false,
+  "exit_code": 0,
+  "elapsed_s": 91.6
+}

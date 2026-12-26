@@ -1,0 +1,10 @@
+{
+  "instance_id": "astropy__astropy-14598",
+  "image": "swebench/sweb.eval.x86_64.astropy_1776_astropy-14598:latest",
+  "status": "completed",
+  "patch_applied": true,
+  "resolved": false,
+  "patch_successfully_applied": true,
+  "exit_code": 0,
+  "elapsed_s": 47.8
+}

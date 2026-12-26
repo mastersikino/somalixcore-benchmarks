@@ -1,0 +1,10 @@
+{
+  "instance_id": "django__django-14034",
+  "image": "swebench/sweb.eval.x86_64.django_1776_django-14034:latest",
+  "status": "completed",
+  "patch_applied": true,
+  "resolved": false,
+  "patch_successfully_applied": true,
+  "exit_code": 0,
+  "elapsed_s": 11.7
+}

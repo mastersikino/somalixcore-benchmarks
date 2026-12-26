@@ -1,0 +1,10 @@
+{
+  "instance_id": "psf__requests-6028",
+  "image": "swebench/sweb.eval.x86_64.psf_1776_requests-6028:latest",
+  "status": "completed",
+  "patch_applied": true,
+  "resolved": false,
+  "patch_successfully_applied": true,
+  "exit_code": 0,
+  "elapsed_s": 3.3
+}

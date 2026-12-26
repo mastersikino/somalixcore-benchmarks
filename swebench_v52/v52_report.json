@@ -1,0 +1,6638 @@
+{
+  "total": 500,
+  "nonempty": 454,
+  "tasks_with_valid_repro": 110,
+  "winners": {
+    "v44": 157,
+    "v5": 297,
+    "none": 46
+  },
+  "reasons": {
+    "repro_pass": 24,
+    "only_b_nonempty": 109,
+    "identical_diff": 78,
+    "smaller_diff": 105,
+    "both_empty": 46,
+    "tie_prefer_b": 22,
+    "only_a_nonempty": 40,
+    "no_marker_fallback_smaller": 58,
+    "regression_check": 18
+  },
+  "zero_leakage": true,
+  "rows": [
+    {
+      "instance_id": "astropy__astropy-12907",
+      "winner": "v44",
+      "reason": "repro_pass",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 11,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 11,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 8
+      },
+      "elapsed_s": 8.1
+    },
+    {
+      "instance_id": "astropy__astropy-13033",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "astropy__astropy-13236",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "astropy__astropy-13398",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 52,
+        "v5": 44
+      },
+      "elapsed_s": 4.9
+    },
+    {
+      "instance_id": "astropy__astropy-13453",
+      "winner": "v44",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 6,
+        "v5": 6
+      },
+      "elapsed_s": 5.0
+    },
+    {
+      "instance_id": "astropy__astropy-13579",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "astropy__astropy-13977",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "astropy__astropy-14096",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "astropy__astropy-14182",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "astropy__astropy-14309",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 748,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 748,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 4
+      },
+      "elapsed_s": 24.6
+    },
+    {
+      "instance_id": "astropy__astropy-14365",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "astropy__astropy-14369",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "astropy__astropy-14508",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "astropy__astropy-14539",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "astropy__astropy-14598",
+      "winner": "v44",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 8,
+        "v5": 76
+      },
+      "elapsed_s": 4.0
+    },
+    {
+      "instance_id": "astropy__astropy-14995",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "astropy__astropy-7166",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 2.7
+    },
+    {
+      "instance_id": "astropy__astropy-7336",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "astropy__astropy-7606",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "astropy__astropy-7671",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "astropy__astropy-8707",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "astropy__astropy-8872",
+      "winner": "v5",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 3
+      },
+      "elapsed_s": 11.4
+    },
+    {
+      "instance_id": "django__django-10097",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 4.8
+    },
+    {
+      "instance_id": "django__django-10554",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.7
+    },
+    {
+      "instance_id": "django__django-10880",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-10914",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-10973",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.7
+    },
+    {
+      "instance_id": "django__django-10999",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-11066",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-11087",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-11095",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.4
+    },
+    {
+      "instance_id": "django__django-11099",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-11119",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-11133",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-11138",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.8
+    },
+    {
+      "instance_id": "django__django-11141",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-11149",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-11163",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-11179",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-11206",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.9
+    },
+    {
+      "instance_id": "django__django-11211",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-11239",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-11265",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-11276",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.5
+    },
+    {
+      "instance_id": "django__django-11292",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-11299",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-11333",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 2.0
+    },
+    {
+      "instance_id": "django__django-11400",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 4.2
+    },
+    {
+      "instance_id": "django__django-11433",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.7
+    },
+    {
+      "instance_id": "django__django-11451",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-11477",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.8
+    },
+    {
+      "instance_id": "django__django-11490",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-11532",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 2.5
+    },
+    {
+      "instance_id": "django__django-11551",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-11555",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.6
+    },
+    {
+      "instance_id": "django__django-11603",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-11728",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.7
+    },
+    {
+      "instance_id": "django__django-11734",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-11740",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.2
+    },
+    {
+      "instance_id": "django__django-11749",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-11790",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.6
+    },
+    {
+      "instance_id": "django__django-11815",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-11820",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-11848",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.6
+    },
+    {
+      "instance_id": "django__django-11880",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-11885",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-11951",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-11964",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.3
+    },
+    {
+      "instance_id": "django__django-11999",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-12039",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-12050",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.6
+    },
+    {
+      "instance_id": "django__django-12125",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-12143",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.5
+    },
+    {
+      "instance_id": "django__django-12155",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-12193",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.9
+    },
+    {
+      "instance_id": "django__django-12209",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-12262",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-12273",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.4
+    },
+    {
+      "instance_id": "django__django-12276",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-12304",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-12308",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 2.3
+    },
+    {
+      "instance_id": "django__django-12325",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-12406",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.3
+    },
+    {
+      "instance_id": "django__django-12419",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.7
+    },
+    {
+      "instance_id": "django__django-12663",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 3.0
+    },
+    {
+      "instance_id": "django__django-12708",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 2.7
+    },
+    {
+      "instance_id": "django__django-12713",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-12741",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 2.3
+    },
+    {
+      "instance_id": "django__django-12754",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-12774",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.7
+    },
+    {
+      "instance_id": "django__django-12858",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-12965",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-13012",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.3
+    },
+    {
+      "instance_id": "django__django-13023",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-13028",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-13033",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-13089",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.9
+    },
+    {
+      "instance_id": "django__django-13109",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-13112",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-13121",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.4
+    },
+    {
+      "instance_id": "django__django-13128",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-13158",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.5
+    },
+    {
+      "instance_id": "django__django-13195",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 2.0
+    },
+    {
+      "instance_id": "django__django-13212",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.6
+    },
+    {
+      "instance_id": "django__django-13279",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.5
+    },
+    {
+      "instance_id": "django__django-13297",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 2.3
+    },
+    {
+      "instance_id": "django__django-13315",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-13343",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.7
+    },
+    {
+      "instance_id": "django__django-13344",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-13346",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-13363",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-13401",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-13406",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.7
+    },
+    {
+      "instance_id": "django__django-13410",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-13417",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-13449",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.3
+    },
+    {
+      "instance_id": "django__django-13512",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.6
+    },
+    {
+      "instance_id": "django__django-13513",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-13516",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-13551",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.6
+    },
+    {
+      "instance_id": "django__django-13568",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.1
+    },
+    {
+      "instance_id": "django__django-13569",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-13590",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-13658",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-13670",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.3
+    },
+    {
+      "instance_id": "django__django-13741",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-13786",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-13794",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-13807",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-13809",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-13810",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.5
+    },
+    {
+      "instance_id": "django__django-13820",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-13821",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-13837",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.5
+    },
+    {
+      "instance_id": "django__django-13925",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 1,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 7,
+        "v5": 41
+      },
+      "elapsed_s": 5.2
+    },
+    {
+      "instance_id": "django__django-13933",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-13964",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 9,
+        "v5": 10
+      },
+      "elapsed_s": 5.9
+    },
+    {
+      "instance_id": "django__django-14007",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 7,
+        "v5": 4
+      },
+      "elapsed_s": 6.3
+    },
+    {
+      "instance_id": "django__django-14011",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 25,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 25,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 2
+      },
+      "elapsed_s": 10.9
+    },
+    {
+      "instance_id": "django__django-14017",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 6.7
+    },
+    {
+      "instance_id": "django__django-14034",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-14053",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 14,
+        "v5": 93
+      },
+      "elapsed_s": 4.3
+    },
+    {
+      "instance_id": "django__django-14089",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-14122",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-14140",
+      "winner": "v5",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 1,
+        "v5": 5
+      },
+      "elapsed_s": 5.6
+    },
+    {
+      "instance_id": "django__django-14155",
+      "winner": "v5",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 6
+      },
+      "elapsed_s": 6.7
+    },
+    {
+      "instance_id": "django__django-14170",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 6,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 6,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 6,
+        "v5": 5
+      },
+      "elapsed_s": 6.0
+    },
+    {
+      "instance_id": "django__django-14238",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 6,
+        "v5": 2
+      },
+      "elapsed_s": 4.1
+    },
+    {
+      "instance_id": "django__django-14311",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-14315",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 2
+      },
+      "elapsed_s": 5.2
+    },
+    {
+      "instance_id": "django__django-14349",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 19,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 19,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 3
+      },
+      "elapsed_s": 8.5
+    },
+    {
+      "instance_id": "django__django-14351",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 2
+      },
+      "elapsed_s": 2.8
+    },
+    {
+      "instance_id": "django__django-14373",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-14376",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 79
+      },
+      "elapsed_s": 8.6
+    },
+    {
+      "instance_id": "django__django-14404",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-14434",
+      "winner": "v44",
+      "reason": "regression_check",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 168,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 168,
+          "failed": 6,
+          "new_regressions": 6
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 9.5
+    },
+    {
+      "instance_id": "django__django-14493",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 1
+      },
+      "elapsed_s": 5.5
+    },
+    {
+      "instance_id": "django__django-14500",
+      "winner": "v44",
+      "reason": "regression_check",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 577,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 577,
+          "failed": 2,
+          "new_regressions": 2
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 8
+      },
+      "elapsed_s": 9.9
+    },
+    {
+      "instance_id": "django__django-14534",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 5.3
+    },
+    {
+      "instance_id": "django__django-14539",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-14559",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 6,
+        "v5": 4
+      },
+      "elapsed_s": 5.9
+    },
+    {
+      "instance_id": "django__django-14580",
+      "winner": "v5",
+      "reason": "regression_check",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 578,
+          "failed": 1,
+          "new_regressions": 1
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 578,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 5
+      },
+      "elapsed_s": 13.3
+    },
+    {
+      "instance_id": "django__django-14608",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 5.4
+    },
+    {
+      "instance_id": "django__django-14631",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-14672",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-14725",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 7
+      },
+      "elapsed_s": 5.7
+    },
+    {
+      "instance_id": "django__django-14752",
+      "winner": "v44",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 5,
+        "v5": 2
+      },
+      "elapsed_s": 6.5
+    },
+    {
+      "instance_id": "django__django-14765",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-14771",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-14787",
+      "winner": "v5",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 20,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 20,
+          "failed": 1,
+          "new_regressions": 1
+        }
+      },
+      "diff_lines": {
+        "v44": 7,
+        "v5": 2
+      },
+      "elapsed_s": 6.1
+    },
+    {
+      "instance_id": "django__django-14792",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 8,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 8,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 19,
+        "v5": 4
+      },
+      "elapsed_s": 4.8
+    },
+    {
+      "instance_id": "django__django-14855",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 6,
+        "v5": 21
+      },
+      "elapsed_s": 3.8
+    },
+    {
+      "instance_id": "django__django-14915",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-14999",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 614,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 614,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 11,
+        "v5": 3
+      },
+      "elapsed_s": 9.7
+    },
+    {
+      "instance_id": "django__django-15022",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-15037",
+      "winner": "v5",
+      "reason": "regression_check",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 22,
+          "failed": 1,
+          "new_regressions": 1
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 22,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 5,
+        "v5": 3
+      },
+      "elapsed_s": 10.2
+    },
+    {
+      "instance_id": "django__django-15098",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 103,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 103,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 1,
+        "v5": 1
+      },
+      "elapsed_s": 6.6
+    },
+    {
+      "instance_id": "django__django-15103",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-15104",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-15127",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-15128",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 7,
+        "v5": 50
+      },
+      "elapsed_s": 6.3
+    },
+    {
+      "instance_id": "django__django-15161",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-15252",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-15268",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-15277",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-15278",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-15280",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 1,
+        "v5": 18
+      },
+      "elapsed_s": 5.3
+    },
+    {
+      "instance_id": "django__django-15315",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 43,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 43,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 6
+      },
+      "elapsed_s": 7.8
+    },
+    {
+      "instance_id": "django__django-15368",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-15375",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-15380",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-15382",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 10
+      },
+      "elapsed_s": 4.5
+    },
+    {
+      "instance_id": "django__django-15467",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 4
+      },
+      "elapsed_s": 9.4
+    },
+    {
+      "instance_id": "django__django-15499",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-15503",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-15525",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 24,
+        "v5": 45
+      },
+      "elapsed_s": 5.1
+    },
+    {
+      "instance_id": "django__django-15554",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-15561",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-15563",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-15569",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-15572",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 1,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 1,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 2
+      },
+      "elapsed_s": 5.3
+    },
+    {
+      "instance_id": "django__django-15629",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 179,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 179,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 6,
+        "v5": 4
+      },
+      "elapsed_s": 7.7
+    },
+    {
+      "instance_id": "django__django-15695",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-15731",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 3
+      },
+      "elapsed_s": 5.3
+    },
+    {
+      "instance_id": "django__django-15732",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 180,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 180,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 14,
+        "v5": 6
+      },
+      "elapsed_s": 8.9
+    },
+    {
+      "instance_id": "django__django-15741",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-15814",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-15851",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-15863",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 1,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 1,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 17,
+        "v5": 13
+      },
+      "elapsed_s": 5.8
+    },
+    {
+      "instance_id": "django__django-15916",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-15930",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 181,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 181,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 6
+      },
+      "elapsed_s": 7.7
+    },
+    {
+      "instance_id": "django__django-15957",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-15973",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-15987",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 5.4
+    },
+    {
+      "instance_id": "django__django-16032",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 1,
+        "v5": 1
+      },
+      "elapsed_s": 4.4
+    },
+    {
+      "instance_id": "django__django-16082",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-16100",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 14,
+        "v5": 35
+      },
+      "elapsed_s": 4.6
+    },
+    {
+      "instance_id": "django__django-16116",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-16136",
+      "winner": "v5",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 7
+      },
+      "elapsed_s": 5.9
+    },
+    {
+      "instance_id": "django__django-16139",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 7
+      },
+      "elapsed_s": 6.5
+    },
+    {
+      "instance_id": "django__django-16145",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 5.1
+    },
+    {
+      "instance_id": "django__django-16255",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-16256",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-16263",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-16315",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 284,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 284,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 44
+      },
+      "elapsed_s": 7.6
+    },
+    {
+      "instance_id": "django__django-16333",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-16429",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-16454",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 8,
+        "v5": 7
+      },
+      "elapsed_s": 5.8
+    },
+    {
+      "instance_id": "django__django-16485",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-16493",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 43,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 43,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 6,
+        "v5": 2
+      },
+      "elapsed_s": 8.5
+    },
+    {
+      "instance_id": "django__django-16502",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-16527",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "django__django-16560",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 73,
+          "failed": 4,
+          "new_regressions": 4
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 73,
+          "failed": 4,
+          "new_regressions": 4
+        }
+      },
+      "diff_lines": {
+        "v44": 34,
+        "v5": 28
+      },
+      "elapsed_s": 7.7
+    },
+    {
+      "instance_id": "django__django-16569",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 4
+      },
+      "elapsed_s": 6.4
+    },
+    {
+      "instance_id": "django__django-16595",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-16612",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-16631",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-16642",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 53,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 53,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 5.4
+    },
+    {
+      "instance_id": "django__django-16661",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-16662",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-16667",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 9
+      },
+      "elapsed_s": 5.8
+    },
+    {
+      "instance_id": "django__django-16801",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 43,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 43,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 3
+      },
+      "elapsed_s": 7.3
+    },
+    {
+      "instance_id": "django__django-16819",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 715,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 715,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 9,
+        "v5": 18
+      },
+      "elapsed_s": 33.4
+    },
+    {
+      "instance_id": "django__django-16877",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 1,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 1,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 15,
+        "v5": 10
+      },
+      "elapsed_s": 4.4
+    },
+    {
+      "instance_id": "django__django-16899",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-16901",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-16938",
+      "winner": "v44",
+      "reason": "regression_check",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 186,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 186,
+          "failed": 6,
+          "new_regressions": 6
+        }
+      },
+      "diff_lines": {
+        "v44": 10,
+        "v5": 2
+      },
+      "elapsed_s": 9.4
+    },
+    {
+      "instance_id": "django__django-16950",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "django__django-17029",
+      "winner": "v44",
+      "reason": "regression_check",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 43,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 1,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 1,
+        "v5": 21
+      },
+      "elapsed_s": 11.3
+    },
+    {
+      "instance_id": "django__django-17084",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 11
+      },
+      "elapsed_s": 4.7
+    },
+    {
+      "instance_id": "django__django-17087",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "django__django-7530",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "django__django-9296",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-13989",
+      "winner": "v44",
+      "reason": "regression_check",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 3,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 3,
+          "failed": 1,
+          "new_regressions": 1
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 69
+      },
+      "elapsed_s": 14.3
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-14623",
+      "winner": "v5",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 16,
+        "v5": 9
+      },
+      "elapsed_s": 8.7
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-20488",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-20676",
+      "winner": "v5",
+      "reason": "regression_check",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 33,
+          "failed": 2,
+          "new_regressions": 1
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 33,
+          "failed": 1,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 4
+      },
+      "elapsed_s": 22.8
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-20826",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-20859",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-21568",
+      "winner": "v44",
+      "reason": "regression_check",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 95,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 95,
+          "failed": 26,
+          "new_regressions": 26
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 6
+      },
+      "elapsed_s": 20.9
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-22719",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 89,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 89,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 7,
+        "v5": 3
+      },
+      "elapsed_s": 17.1
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-22865",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-22871",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23299",
+      "winner": "v5",
+      "reason": "regression_check",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 23,
+          "failed": 15,
+          "new_regressions": 14
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 23,
+          "failed": 1,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 1
+      },
+      "elapsed_s": 18.7
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23314",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 17
+      },
+      "elapsed_s": 6.9
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23412",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-23476",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 1,
+        "v5": 3
+      },
+      "elapsed_s": 10.6
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24026",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24149",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24177",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 24,
+          "failed": 1,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 24,
+          "failed": 1,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 1
+      },
+      "elapsed_s": 14.4
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24570",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 271,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 271,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 23,
+        "v5": 4
+      },
+      "elapsed_s": 13.1
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24627",
+      "winner": "v5",
+      "reason": "regression_check",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 27,
+          "failed": 1,
+          "new_regressions": 1
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 27,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 61
+      },
+      "elapsed_s": 10.1
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24637",
+      "winner": "v44",
+      "reason": "regression_check",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 278,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 278,
+          "failed": 13,
+          "new_regressions": 5
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 36
+      },
+      "elapsed_s": 17.9
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24870",
+      "winner": "v44",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 65,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 65,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 5,
+        "v5": 13
+      },
+      "elapsed_s": 19.9
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-24970",
+      "winner": "v5",
+      "reason": "regression_check",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 133,
+          "failed": 120,
+          "new_regressions": 118
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 130,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 1,
+        "v5": 2
+      },
+      "elapsed_s": 32.3
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25122",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25287",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 30
+      },
+      "elapsed_s": 9.8
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25311",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25332",
+      "winner": "v5",
+      "reason": "regression_check",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 120,
+          "failed": 2,
+          "new_regressions": 2
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 120,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 11,
+        "v5": 9
+      },
+      "elapsed_s": 33.3
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25479",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 4
+      },
+      "elapsed_s": 6.9
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25775",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-25960",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26113",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26208",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26291",
+      "winner": "v44",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 285,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 285,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 2
+      },
+      "elapsed_s": 16.9
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26342",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "matplotlib__matplotlib-26466",
+      "winner": "v44",
+      "reason": "regression_check",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 55,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 55,
+          "failed": 1,
+          "new_regressions": 1
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 7
+      },
+      "elapsed_s": 22.5
+    },
+    {
+      "instance_id": "mwaskom__seaborn-3069",
+      "winner": "v5",
+      "reason": "regression_check",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 250,
+          "failed": 137,
+          "new_regressions": 63
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 250,
+          "failed": 74,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 41
+      },
+      "elapsed_s": 31.3
+    },
+    {
+      "instance_id": "mwaskom__seaborn-3187",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "pallets__flask-5014",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "psf__requests-1142",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "psf__requests-1724",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 5
+      },
+      "elapsed_s": 2.3
+    },
+    {
+      "instance_id": "psf__requests-1766",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "psf__requests-1921",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "psf__requests-2317",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "psf__requests-2931",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "psf__requests-5414",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "psf__requests-6028",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 5,
+        "v5": 5
+      },
+      "elapsed_s": 2.6
+    },
+    {
+      "instance_id": "pydata__xarray-2905",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "pydata__xarray-3095",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 242,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 242,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 7,
+        "v5": 2
+      },
+      "elapsed_s": 20.4
+    },
+    {
+      "instance_id": "pydata__xarray-3151",
+      "winner": "v5",
+      "reason": "regression_check",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 66,
+          "failed": 1,
+          "new_regressions": 1
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 66,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 9,
+        "v5": 3
+      },
+      "elapsed_s": 20.5
+    },
+    {
+      "instance_id": "pydata__xarray-3305",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "pydata__xarray-3677",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "pydata__xarray-3993",
+      "winner": "v5",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 883,
+          "failed": 1,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 883,
+          "failed": 1,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 6,
+        "v5": 8
+      },
+      "elapsed_s": 38.3
+    },
+    {
+      "instance_id": "pydata__xarray-4075",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 958,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 958,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 1,
+        "v5": 2
+      },
+      "elapsed_s": 35.6
+    },
+    {
+      "instance_id": "pydata__xarray-4094",
+      "winner": "v5",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 812,
+          "failed": 1,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 812,
+          "failed": 1,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 32.3
+    },
+    {
+      "instance_id": "pydata__xarray-4356",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 11,
+        "v5": 19
+      },
+      "elapsed_s": 10.7
+    },
+    {
+      "instance_id": "pydata__xarray-4629",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "pydata__xarray-4687",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "pydata__xarray-4695",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "pydata__xarray-4966",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 8,
+        "v5": 30
+      },
+      "elapsed_s": 2.3
+    },
+    {
+      "instance_id": "pydata__xarray-6461",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "pydata__xarray-6599",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "pydata__xarray-6721",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "pydata__xarray-6744",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "pydata__xarray-6938",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "pydata__xarray-6992",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 13.7
+    },
+    {
+      "instance_id": "pydata__xarray-7229",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "pydata__xarray-7233",
+      "winner": "v5",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 13,
+        "v5": 8
+      },
+      "elapsed_s": 157.9
+    },
+    {
+      "instance_id": "pydata__xarray-7393",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "pylint-dev__pylint-4551",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "pylint-dev__pylint-4604",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 59,
+        "v5": 2
+      },
+      "elapsed_s": 15.5
+    },
+    {
+      "instance_id": "pylint-dev__pylint-4661",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 11
+      },
+      "elapsed_s": 1.7
+    },
+    {
+      "instance_id": "pylint-dev__pylint-4970",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 7.2
+    },
+    {
+      "instance_id": "pylint-dev__pylint-6386",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "pylint-dev__pylint-6528",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 9,
+        "v5": 4
+      },
+      "elapsed_s": 5.2
+    },
+    {
+      "instance_id": "pylint-dev__pylint-6903",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 4
+      },
+      "elapsed_s": 4.5
+    },
+    {
+      "instance_id": "pylint-dev__pylint-7080",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 2,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 2,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 7,
+        "v5": 51
+      },
+      "elapsed_s": 12.8
+    },
+    {
+      "instance_id": "pylint-dev__pylint-7277",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 9,
+        "v5": 3
+      },
+      "elapsed_s": 3.1
+    },
+    {
+      "instance_id": "pylint-dev__pylint-8898",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 9,
+        "v5": 13
+      },
+      "elapsed_s": 7.2
+    },
+    {
+      "instance_id": "pytest-dev__pytest-10051",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 1,
+        "v5": 1
+      },
+      "elapsed_s": 4.3
+    },
+    {
+      "instance_id": "pytest-dev__pytest-10081",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-10356",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5262",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 5,
+        "v5": 8
+      },
+      "elapsed_s": 2.1
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5631",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5787",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 31,
+        "v5": 53
+      },
+      "elapsed_s": 1.9
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5809",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-5840",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 2.5
+    },
+    {
+      "instance_id": "pytest-dev__pytest-6197",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-6202",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7205",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 2
+      },
+      "elapsed_s": 1.4
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7236",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 4
+      },
+      "elapsed_s": 182.3
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7324",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7432",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7490",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 6
+      },
+      "elapsed_s": 3.1
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7521",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7571",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 5,
+        "v5": 2
+      },
+      "elapsed_s": 4.2
+    },
+    {
+      "instance_id": "pytest-dev__pytest-7982",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "pytest-dev__pytest-8399",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 3.5
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-10297",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-10844",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 3.0
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-10908",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.3
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-11310",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-11578",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-12585",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-12682",
+      "winner": "v5",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 2.4
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-12973",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.8
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13124",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13135",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13142",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.4
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13328",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13439",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13496",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 2.0
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-13779",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 2.3
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14053",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14087",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.4
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14141",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14496",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14629",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 1.7
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14710",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14894",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 2.4
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-14983",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-15100",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25102",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 8,
+        "v5": 14
+      },
+      "elapsed_s": 6.9
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25232",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 6,
+        "v5": 5
+      },
+      "elapsed_s": 6.0
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25747",
+      "winner": "v44",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 5
+      },
+      "elapsed_s": 6.4
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25931",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-25973",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-26194",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-26323",
+      "winner": "v44",
+      "reason": "repro_pass",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 46
+      },
+      "elapsed_s": 7.2
+    },
+    {
+      "instance_id": "scikit-learn__scikit-learn-9288",
+      "winner": "v44",
+      "reason": "no_marker_fallback_smaller",
+      "elapsed_s": 2.0
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10323",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10435",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 5,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 5,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 5
+      },
+      "elapsed_s": 4.9
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10449",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10466",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 9
+      },
+      "elapsed_s": 3.8
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10614",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-10673",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 3,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 3,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 11.5
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-11445",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 7,
+        "v5": 7
+      },
+      "elapsed_s": 3.2
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-11510",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7440",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 9,
+          "failed": 1,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 9,
+          "failed": 1,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 6.4
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7454",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 16,
+        "v5": 2
+      },
+      "elapsed_s": 4.6
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7462",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7590",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7748",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 34
+      },
+      "elapsed_s": 2.7
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7757",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7889",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7910",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 15,
+        "v5": 5
+      },
+      "elapsed_s": 2.5
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-7985",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8035",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 8,
+        "v5": 2
+      },
+      "elapsed_s": 3.3
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8056",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 6,
+        "v5": 2
+      },
+      "elapsed_s": 2.5
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8120",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 7,
+          "failed": 2,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 7,
+          "failed": 2,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 2
+      },
+      "elapsed_s": 5.8
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8265",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8269",
+      "winner": "v5",
+      "reason": "repro_pass",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 1
+      },
+      "elapsed_s": 6.0
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8459",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 13,
+        "v5": 2
+      },
+      "elapsed_s": 6.4
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8475",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8548",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 38
+      },
+      "elapsed_s": 2.5
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8551",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 13,
+        "v5": 8
+      },
+      "elapsed_s": 2.3
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8593",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8595",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8621",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 6,
+        "v5": 11
+      },
+      "elapsed_s": 2.7
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8638",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 7
+      },
+      "elapsed_s": 2.5
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-8721",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9229",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 33,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 33,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 34
+      },
+      "elapsed_s": 5.1
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9230",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9258",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9281",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9320",
+      "winner": "v5",
+      "reason": "regression_check",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 9,
+          "failed": 5,
+          "new_regressions": 5
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 9,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 2
+      },
+      "elapsed_s": 4.7
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9367",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9461",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 6,
+        "v5": 8
+      },
+      "elapsed_s": 4.7
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9591",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 6,
+        "v5": 18
+      },
+      "elapsed_s": 3.6
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9602",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 7,
+        "v5": 4
+      },
+      "elapsed_s": 6.2
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9658",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9673",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9698",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 20
+      },
+      "elapsed_s": 2.4
+    },
+    {
+      "instance_id": "sphinx-doc__sphinx-9711",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 9
+      },
+      "elapsed_s": 3.0
+    },
+    {
+      "instance_id": "sympy__sympy-11618",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 12,
+        "v5": 4
+      },
+      "elapsed_s": 6.0
+    },
+    {
+      "instance_id": "sympy__sympy-12096",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-12419",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sympy__sympy-12481",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sympy__sympy-12489",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sympy__sympy-13031",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 10,
+        "v5": 3
+      },
+      "elapsed_s": 3.6
+    },
+    {
+      "instance_id": "sympy__sympy-13091",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 8,
+        "v5": 83
+      },
+      "elapsed_s": 4.8
+    },
+    {
+      "instance_id": "sympy__sympy-13372",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-13480",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "sympy__sympy-13551",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-13615",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 7
+      },
+      "elapsed_s": 6.3
+    },
+    {
+      "instance_id": "sympy__sympy-13647",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 27,
+        "v5": 2
+      },
+      "elapsed_s": 3.7
+    },
+    {
+      "instance_id": "sympy__sympy-13757",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-13798",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sympy__sympy-13852",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 2
+      },
+      "elapsed_s": 5.3
+    },
+    {
+      "instance_id": "sympy__sympy-13877",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "sympy__sympy-13878",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-13974",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sympy__sympy-14248",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 7
+      },
+      "elapsed_s": 5.8
+    },
+    {
+      "instance_id": "sympy__sympy-14531",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 1,
+        "v5": 25
+      },
+      "elapsed_s": 5.8
+    },
+    {
+      "instance_id": "sympy__sympy-14711",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "sympy__sympy-14976",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 5
+      },
+      "elapsed_s": 3.9
+    },
+    {
+      "instance_id": "sympy__sympy-15017",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-15345",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "sympy__sympy-15349",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-15599",
+      "winner": "v44",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 6,
+        "v5": 6
+      },
+      "elapsed_s": 7.2
+    },
+    {
+      "instance_id": "sympy__sympy-15809",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 2
+      },
+      "elapsed_s": 5.4
+    },
+    {
+      "instance_id": "sympy__sympy-15875",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-15976",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-16450",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sympy__sympy-16597",
+      "winner": "v5",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 4
+      },
+      "elapsed_s": 8.0
+    },
+    {
+      "instance_id": "sympy__sympy-16766",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 4
+      },
+      "elapsed_s": 6.8
+    },
+    {
+      "instance_id": "sympy__sympy-16792",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-16886",
+      "winner": "v44",
+      "reason": "repro_pass",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 78
+      },
+      "elapsed_s": 6.7
+    },
+    {
+      "instance_id": "sympy__sympy-17139",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 9,
+        "v5": 6
+      },
+      "elapsed_s": 6.9
+    },
+    {
+      "instance_id": "sympy__sympy-17318",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-17630",
+      "winner": "v44",
+      "reason": "repro_pass",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 1,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 19,
+        "v5": 24
+      },
+      "elapsed_s": 6.2
+    },
+    {
+      "instance_id": "sympy__sympy-17655",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-18189",
+      "winner": "v44",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 71
+      },
+      "elapsed_s": 6.2
+    },
+    {
+      "instance_id": "sympy__sympy-18199",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "sympy__sympy-18211",
+      "winner": "v5",
+      "reason": "tie_prefer_b",
+      "valid_repros": 1,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 5,
+        "v5": 5
+      },
+      "elapsed_s": 6.0
+    },
+    {
+      "instance_id": "sympy__sympy-18698",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-18763",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sympy__sympy-19040",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-19346",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 9,
+        "v5": 6
+      },
+      "elapsed_s": 5.6
+    },
+    {
+      "instance_id": "sympy__sympy-19495",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 0,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 5,
+        "v5": 48
+      },
+      "elapsed_s": 5.0
+    },
+    {
+      "instance_id": "sympy__sympy-19637",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "sympy__sympy-19783",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-19954",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sympy__sympy-20154",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sympy__sympy-20428",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "sympy__sympy-20438",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 1,
+        "v5": 8
+      },
+      "elapsed_s": 6.0
+    },
+    {
+      "instance_id": "sympy__sympy-20590",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-20801",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sympy__sympy-20916",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-21379",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 5,
+        "v5": 4
+      },
+      "elapsed_s": 6.1
+    },
+    {
+      "instance_id": "sympy__sympy-21596",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sympy__sympy-21612",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "sympy__sympy-21847",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-21930",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-22080",
+      "winner": "none",
+      "reason": "both_empty"
+    },
+    {
+      "instance_id": "sympy__sympy-22456",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "sympy__sympy-22714",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "sympy__sympy-22914",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "sympy__sympy-23262",
+      "winner": "v5",
+      "reason": "identical_diff"
+    },
+    {
+      "instance_id": "sympy__sympy-23413",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 9,
+        "v5": 36
+      },
+      "elapsed_s": 3.4
+    },
+    {
+      "instance_id": "sympy__sympy-23534",
+      "winner": "v5",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 10,
+        "v5": 2
+      },
+      "elapsed_s": 6.1
+    },
+    {
+      "instance_id": "sympy__sympy-23824",
+      "winner": "v44",
+      "reason": "only_a_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-23950",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-24066",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 3,
+        "v5": 4
+      },
+      "elapsed_s": 6.1
+    },
+    {
+      "instance_id": "sympy__sympy-24213",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-24443",
+      "winner": "v5",
+      "reason": "repro_pass",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 0,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 4,
+        "v5": 30
+      },
+      "elapsed_s": 5.8
+    },
+    {
+      "instance_id": "sympy__sympy-24539",
+      "winner": "v44",
+      "reason": "smaller_diff",
+      "valid_repros": 2,
+      "stats": {
+        "v44": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        },
+        "v5": {
+          "apply_ok": true,
+          "compile_ok": true,
+          "repros_passed": 2,
+          "tests_ran": 0,
+          "failed": 0,
+          "new_regressions": 0
+        }
+      },
+      "diff_lines": {
+        "v44": 2,
+        "v5": 5
+      },
+      "elapsed_s": 5.3
+    },
+    {
+      "instance_id": "sympy__sympy-24562",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    },
+    {
+      "instance_id": "sympy__sympy-24661",
+      "winner": "v5",
+      "reason": "only_b_nonempty"
+    }
+  ]
+}
